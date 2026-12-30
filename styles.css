@@ -85,7 +85,7 @@
 :root{--nav:#0c1930;--nav2:#142945;--ink:#12283d;--muted:#526779;--line:#dbe3e8;--canvas:#f5f4ef;--gold:#b89147;--shadow:0 12px 35px #2435440b;--radius:22px;--rail:258px}
 body{background:radial-gradient(ellipse at 96% 7%,#eae4d8 0,transparent 37%),radial-gradient(ellipse at 25% 35%,#edf1f2 0,transparent 34%),var(--canvas)}
 .sidebar{background:radial-gradient(ellipse at 0 5%,#23364d 0,transparent 50%),linear-gradient(155deg,#0c1c35,#091629);padding:26px 17px}
-.sidebar:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(125deg,#fff0 0 22px,#fff008 23px,#fff0 24px);pointer-events:none}
+.sidebar:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(125deg,transparent 0 37px,rgba(255,255,255,.045) 38px,transparent 39px);pointer-events:none}
 .brand{position:relative;gap:12px;padding:0 4px 24px}
 .brand-logos{gap:10px}.brand-logos img{width:52px;height:52px;box-shadow:0 0 0 2px #ffffff34}
 .brand-hierarchy{gap:4px}.brand-hierarchy strong{font-size:.95rem!important;color:#f4e9d2!important}.brand-hierarchy>span{font-size:.81rem!important;color:#ced9e5!important}.brand-hierarchy small{letter-spacing:.2em}
