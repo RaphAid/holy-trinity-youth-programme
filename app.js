@@ -1,0 +1,194 @@
+(() => {
+  'use strict';
+  const P = window.MINISTRY_PLAN;
+  if (!P) { document.querySelector('#view').textContent='Programme data could not load.'; return; }
+  const $=s=>document.querySelector(s);
+  const $$=s=>[...document.querySelectorAll(s)];
+  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const months=P.months;
+  const events=[...months.flatMap(m=>m.weeks.map(e=>({...e,type:'Sunday session',kind:'sunday'}))),...P.special.map(e=>({...e,kind:e.id.startsWith('N')?'course':e.type==='Personal development training'?'training':'special'}))].sort((a,b)=>a.date.localeCompare(b.date)||a.start.localeCompare(b.start));
+  const byId=Object.fromEntries(events.map(e=>[e.id,e]));
+  const courseById=Object.fromEntries(P.newcomer.weeks.map(e=>[e.id,e]));
+  const trainingById=Object.fromEntries(P.development.events.map(e=>[e.id,e]));
+  const pillarById=Object.fromEntries(P.pillars.map(p=>[p.id,p]));
+  const viewNames={overview:'Overview',calendar:'Annual calendar',discover:'Discover Jesus',development:'Grow & lead',vision:'Vision & strategy',carols:'Carols Day',resources:'Resources'};
+  const kindLabels={sunday:'Sunday worship',course:'Discover Jesus',training:'Training / career',special:'Special programme'};
+  const shortKind={sunday:'Youth worship',course:'Jesus course',training:'Training',special:'Special'};
+  const state={view:'overview',month:1,query:'',kind:'all',pillar:'all',calendarView:'calendar',motionPaused:window.matchMedia('(prefers-reduced-motion: reduce)').matches};
+  const fmtDate=(iso,opts={month:'short',day:'numeric',year:'numeric'})=>new Intl.DateTimeFormat('en-CA',{...opts,timeZone:'UTC'}).format(new Date(iso+'T12:00:00Z'));
+  const fmtTime=t=>{const [h,m]=t.split(':').map(Number);return (h%12||12)+':'+String(m).padStart(2,'0')+' '+(h<12?'AM':'PM')};
+  const timeRange=e=>fmtTime(e.start)+' – '+fmtTime(e.end);
+  const fullDate=e=>fmtDate(e.date,{weekday:'long',month:'long',day:'numeric',year:'numeric'});
+  const dateMonth=e=>Number(e.date.slice(5,7));
+  const pillar=e=>pillarById[e.pillar]?.name||'Formation';
+  const kind=e=>kindLabels[e.kind];
+  const teg=e=>'<span class="tag '+esc(e.kind==='sunday'?e.pillar:e.kind)+'">'+esc(kind(e))+'</span>';
+  const tag=(label,cls='')=>'<span class="tag '+esc(cls)+'">'+esc(label)+'</span>';
+  const goButton=(text,view,cls='button secondary')=>'<button type="button" class="'+cls+'" data-go="'+esc(view)+'">'+esc(text)+'</button>';
+  const notice=(text,head='Planning note')=>'<div class="notice"><span class="notice-icon" aria-hidden="true">ⓘ</span><div><b>'+esc(head)+'</b> '+esc(text)+'</div></div>';
+  const heading=(eyebrow,title,description)=>'<div class="page-heading"><div class="eyebrow">'+esc(eyebrow)+'</div><h1>'+esc(title)+'</h1><p>'+esc(description)+'</p></div>';
+  const section=(title,sub,body,extra='')=>'<section class="panel"><div class="section-title"><div><h2>'+esc(title)+'</h2>'+(sub?'<p>'+esc(sub)+'</p>':'')+'</div>'+extra+'</div>'+body+'</section>';
+  function eventCount(items){
+    const seen=new Map();let clashes=0;
+    for(const e of items){if(!seen.has(e.date))seen.set(e.date,[]);seen.get(e.date).push(e)}
+    for(const list of seen.values()){list.sort((a,b)=>a.start.localeCompare(b.start));for(let i=0;i<list.length;i++)for(let j=i+1;j<list.length;j++)if(list[i].start<list[j].end&&list[j].start<list[i].end)clashes++}
+    return clashes;
+  }
+  const clashes=eventCount(events);
+  function metric(label,note,num,c){return '<article class="metric" style="--c:'+esc(c)+'"><span class="metric-label">'+esc(label)+'</span><strong>'+num+'</strong><small>'+esc(note)+'</small></article>'}
+  const eventCard=e=>'<article class="event-card"><div class="date-tile"><small>'+esc(fmtDate(e.date,{month:'short'}))+'</small><strong>'+esc(e.date.slice(8))+'</strong><small>'+esc(fmtDate(e.date,{weekday:'short'}))+'</small></div><div>'+ '<div class="tag-row">'+teg(e)+(e.joint?tag('First Sunday','proposed'):'')+'</div><h3>'+esc(e.title)+'</h3><div class="event-time">'+esc(timeRange(e))+' · Montréal (ET)</div></div><button type="button" class="event-open" aria-label="View details for '+esc(e.title)+'" data-event="'+esc(e.id)+'">View details ↗</button></article>';
+  function overview(){
+    const counts={sunday:events.filter(e=>e.kind==='sunday').length,special:events.filter(e=>e.kind!=='sunday').length};
+    const pillarIcons=['✧','◇','◎','↗'];
+    return '<section class="hero"><video class="hero-bg" id="heroVideo" loop muted playsinline preload="metadata" poster="./dawn-poster.jpg" aria-hidden="true"><source src="./dawn.mp4" type="video/mp4"></video><div class="hero-content"><div class="eyebrow">A year of purpose · Holy Trinity Montréal</div><h1>Rooted in Christ.<br><em>Ready for life.</em></h1><p>'+esc(P.theme)+'. A proposed annual journey of faith, friendship, learning and service for every young person.</p><div class="hero-actions">'+goButton('Explore programme','calendar','button primary')+goButton('Discover Jesus','discover','button hero-secondary')+'</div></div><button id="motionToggle" type="button" class="motion-toggle" aria-label="Pause background motion">Ⅱ &nbsp; Pause motion</button></section>'+
+      '<div class="metrics-grid">'+metric('Sunday sessions','Weekly discipleship',counts.sunday,'#427bab')+metric('Special activities','Including course & training',counts.special,'#b78a45')+metric('Discover Jesus','Annual six-week journey',P.newcomer.weeks.length,'#8b5999')+metric('Grow & lead','Hands-on training events',P.development.events.length,'#338270')+'</div>'+
+      '<div class="shortcuts"><article class="feature discover"><span class="eyebrow">New to faith?</span><h3>Discover Jesus</h3><p>A six-week welcome for new believers, newcomers and anyone with questions about Jesus.</p>'+goButton('Explore curriculum','discover','button primary small')+'</article><article class="feature skills"><span class="eyebrow">Learn by doing</span><h3>Personal development, leadership &amp; career</h3><p>Practical workshops, mentoring and networking to help youth thrive in church and everyday life.</p>'+goButton('Explore training','development','button primary small')+'</article></div>'+
+      section('Four pathways. One mission.','The heart of our proposed youth ministry strategy.','<div class="pillars">'+P.pillars.map((p,i)=>'<article class="pillar '+esc(p.id)+'"><span class="pillar-icon" aria-hidden="true">'+pillarIcons[i]+'</span><h3>'+esc(p.name)+'</h3><p>'+esc(p.description)+'</p><small>'+esc(p.outcome)+'</small></article>').join('')+'</div>',goButton('Vision & strategy','vision','button secondary small'))+
+      section('The quarterly journey','From faith foundations to Christian service.','<div class="quarter-grid">'+P.quarters.map(q=>'<article class="quarter"><span>'+esc(q.months)+'</span><strong>'+esc(q.label)+'</strong><p>'+esc(q.goal)+'</p><small>'+esc(q.review)+'</small></article>').join('')+'</div>')+
+      section('First programmes in 2027','Start with worship, listening and faith exploration. All dates remain proposed.','<div class="event-list">'+events.slice(0,5).map(eventCard).join('')+'</div>',goButton('See full calendar','calendar','button secondary small'))+
+      notice('The '+events.length+' scheduled programme items have '+clashes+' internal time overlaps. They have not been cleared against the church/circuit calendar or venue bookings. Every event is provisional.','Schedule review');
+  }
+  function calendar(){
+    return heading('2027 programme · Montréal local time','Annual calendar','Explore the full year of worship, Bible study, fellowship, outreach, the annual Discover Jesus course and practical skills training.')+
+      '<div class="stat-strip"><div class="stat-pill"><strong>'+events.length+'</strong><small>Planned activities</small></div><div class="stat-pill"><strong>'+clashes+'</strong><small>Internal overlaps</small></div><div class="stat-pill"><strong>ET</strong><small>Montréal EST/EDT</small></div></div>'+
+      notice(P.schedule.rule+' '+P.schedule.sunday,'Proposed, not confirmed')+
+      '<section class="panel"><div class="section-title"><div><h2>Find a programme</h2><p>Browse by month, topic or ministry pathway.</p></div><div class="badge-row"><button class="button secondary small" id="exportCalendar" type="button">Export ICS</button><button class="button secondary small" id="printCalendar" type="button">Print</button></div></div>'+
+      '<div class="toolbar"><div class="field wide"><label for="searchEvents">SEARCH PROGRAMME</label><input id="searchEvents" type="search" placeholder="Try career, prayer or Jesus" value="'+esc(state.query)+'"></div>'+
+      '<div class="field"><label for="typeFilter">PROGRAMME TYPE</label><select id="typeFilter"><option value="all">All programmes</option>'+Object.entries(kindLabels).map(([k,v])=>'<option value="'+k+'" '+(k===state.kind?'selected':'')+'>'+esc(v)+'</option>').join('')+'</select></div>'+
+      '<div class="field"><label for="pillarFilter">PATHWAY</label><select id="pillarFilter"><option value="all">All pathways</option>'+P.pillars.map(p=>'<option value="'+esc(p.id)+'" '+(state.pillar===p.id?'selected':'')+'>'+esc(p.name)+'</option>').join('')+'</select></div></div>'+
+      '<div class="month-tabs" role="group" aria-label="Choose month"><button class="month-tab '+(state.month===0?'active':'')+'" data-month="0" aria-pressed="'+(state.month===0)+'">All year</button>'+months.map(m=>'<button class="month-tab '+(m.number===state.month?'active':'')+'" data-month="'+m.number+'" aria-pressed="'+(m.number===state.month)+'">'+esc(m.month.slice(0,3))+'</button>').join('')+'</div>'+
+      '<div class="view-toggle" role="group" aria-label="Calendar display"><button data-calview="calendar" type="button" class="'+(state.calendarView==='calendar'&&state.month?'active':'')+'" aria-pressed="'+(state.calendarView==='calendar'&&!!state.month)+'">▦ Calendar</button><button data-calview="list" type="button" class="'+(state.calendarView==='list'||!state.month?'active':'')+'" aria-pressed="'+(state.calendarView==='list'||!state.month)+'">☷ List</button></div><div id="calendarResults"></div></section>'+
+      section('Time coordination','How the proposed schedule was built.','<div class="section-copy"><p><strong>Sunday youth worship:</strong> '+esc(P.schedule.sunday)+'</p><p><strong>Discover Jesus:</strong> '+esc(P.schedule.course)+'</p><p><strong>Training workshops:</strong> '+esc(P.schedule.training)+'</p><p><strong>Whole-church coordination:</strong> '+esc(P.schedule.buffer)+'</p></div>');
+  }
+  function filtered(){
+    let q=state.query.trim().toLowerCase();
+    return events.filter(e=>(!state.month||dateMonth(e)===state.month)&&(state.kind==='all'||e.kind===state.kind)&&(state.pillar==='all'||e.pillar===state.pillar)&&(!q||[e.title,e.scripture,e.outcome,e.type,e.track,e.lead,e.format,pillar(e),kind(e),e.date].filter(Boolean).join(' ').toLowerCase().includes(q)));
+  }
+  function renderMonthGrid(items){
+    const m=state.month;const year=P.year;const first=new Date(Date.UTC(year,m-1,1)).getUTCDay();const days=new Date(Date.UTC(year,m,0)).getUTCDate();const prevDays=new Date(Date.UTC(year,m-1,0)).getUTCDate();const cells=Math.ceil((first+days)/7)*7;
+    let html='<div class="calendar-grid">'+['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].map(v=>'<div class="weekday">'+v+'</div>').join('');
+    for(let i=0;i<cells;i++){let d=i-first+1,inside=d>=1&&d<=days;const label=d<1?prevDays+d:d>days?d-days:d;const ev=inside?items.filter(e=>Number(e.date.slice(8))===d):[];
+      html+='<div class="day '+(!inside?'off':(ev.length?'has-event':''))+'"><span>'+label+'</span>'+ev.map(e=>'<button class="event-chip" data-kind="'+e.kind+'" data-event="'+esc(e.id)+'" aria-label="'+esc(e.title+', '+fmtDate(e.date)+', '+timeRange(e))+'"><span class="cell-long">'+esc(e.title)+'</span><span class="cell-short">'+esc(shortKind[e.kind])+'</span></button>').join('')+'</div>'}
+    return html+'</div>';
+  }
+  function refreshCalendar(){
+    const target=$('#calendarResults');if(!target)return;
+    const items=filtered(),m=months.find(m=>m.number===state.month);
+    let html='<div class="nav-month"><div><h2>'+esc(m?m.month+' '+P.year:'All of '+P.year)+'</h2><p>'+esc(m?m.theme:'The complete annual programme')+'</p></div><div class="month-actions"><button type="button" class="month-button" data-step="-1" aria-label="Previous month" '+(!m||state.month===1?'disabled':'')+'>‹</button><button type="button" class="month-button" data-step="1" aria-label="Next month" '+(!m||state.month===12?'disabled':'')+'>›</button></div></div>';
+    if(state.calendarView==='calendar'&&m)html+=renderMonthGrid(items);
+    html+='<div class="list-heading"><h3>'+esc(state.month?'Programmes this month':'All matching programmes')+'</h3><span role="status">'+items.length+' result'+(items.length!==1?'s':'')+'</span></div><div class="event-list">';
+    html+=items.length?items.map(eventCard).join(''):'<div class="empty">No matching programmes. Try another keyword, pathway or month.</div>';
+    target.innerHTML=html+'</div>';
+  }
+  function discover(){
+    const n=P.newcomer;
+    return '<header class="program-hero purple"><span class="eyebrow">Discipleship · Annual six-week course</span><h1>Discover Jesus</h1><p>'+esc(n.subtitle)+'</p><div class="tag-row"><span class="hero-tag">6 consecutive Saturdays</span><span class="hero-tag">16 Jan – 20 Feb 2027</span><span class="hero-tag">3:00 – 4:15 PM ET</span></div></header>'+
+      section('A welcoming first step','For seekers, newcomers and new believers.','<div class="two-col"><div class="section-copy"><h3>Who is this for?</h3><p>'+esc(n.audience)+'</p><h3>Why it matters</h3><p>'+esc(n.purpose)+'</p></div><div class="section-copy"><h3>What to expect</h3><p>'+esc(n.format)+'</p><h3>After six weeks</h3><p>'+esc(n.followup)+'</p></div></div>')+
+      notice(n.scheduling,'Proposed annual cohort')+
+      '<div class="list-heading"><h3>The six-week curriculum</h3><span>Scripture · discussion · practice</span></div><div class="course-grid">'+n.weeks.map((w,i)=>'<article class="module-card"><div class="module-top"><div class="module-number">'+String(i+1).padStart(2,'0')+'</div><div class="module-date">'+esc(fmtDate(w.date,{weekday:'short',month:'short',day:'numeric'}))+'<br>'+esc(timeRange(w))+' ET</div></div><h2>'+esc(w.title)+'</h2><div class="scripture">'+esc(w.scripture)+'</div><div class="section-copy"><p>'+esc(w.bigIdea)+'</p><span class="label">Learning outcome</span><p>'+esc(w.outcome)+'</p><span class="label">Meeting format</span><p>'+esc(w.format)+'</p><div class="practice"><strong>Practice this week</strong><br>'+esc(w.practice)+'</div><details><summary>Discussion prompts</summary><ul>'+w.discussion.map(q=>'<li>'+esc(q)+'</li>').join('')+'</ul></details></div><button type="button" class="button secondary small" data-event="'+w.id+'" style="margin-top:12px">View calendar detail</button></article>').join('')+'</div>'+
+      section('Course outcomes','Growth at each person’s own pace.','<div class="section-copy"><ul>'+n.outcomes.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul><p><strong>Care and safeguarding:</strong> '+esc(n.safeguards)+'</p></div>');
+  }
+  function development(){
+    const d=P.development;
+    return '<header class="program-hero teal"><span class="eyebrow">Practical formation · Monthly opportunities</span><h1>Personal Development, Leadership &amp; Career</h1><p>'+esc(d.purpose)+'</p><div class="tag-row"><span class="hero-tag">8 hands-on events</span><span class="hero-tag">2:00 – 4:00 PM ET</span><span class="hero-tag">March – November</span></div></header>'+
+      section('Three ways to grow','A dedicated track, complementing worship and discipleship.','<div class="training-tracks">'+d.tracks.map(t=>'<div class="track"><h3>'+esc(t.name)+'</h3><p>'+esc(t.description)+'</p></div>').join('')+'</div><div class="section-copy" style="margin-top:12px"><p>'+esc(d.format)+'</p></div>')+
+      notice(P.schedule.training+' Facilitator availability, venues and final times are subject to church confirmation.','Proposed training calendar')+
+      '<div class="list-heading"><h3>Workshops &amp; training programmes</h3><span>Practical take-home outputs</span></div><div class="training-grid">'+d.events.map((e,i)=>'<article class="workshop-card"><div class="module-top"><div class="module-number">'+String(i+1).padStart(2,'0')+'</div><div class="module-date">'+esc(fmtDate(e.date,{weekday:'short',month:'short',day:'numeric'}))+'<br>'+esc(timeRange(e))+' ET</div></div><div class="tag-row">'+tag(e.track,'training')+'</div><h2>'+esc(e.title)+'</h2><div class="scripture">'+esc(e.scripture)+'</div><div class="section-copy"><span class="label">Learning goal</span><p>'+esc(e.outcome)+'</p><span class="label">Hands-on activity</span><p>'+esc(e.format)+'</p><div class="output"><strong>Practical output</strong><br>'+esc(e.output)+'</div></div><p class="small-meta">Proposed facilitator: '+esc(e.lead)+'</p><button class="button secondary small" type="button" data-event="'+esc(e.id)+'">View calendar detail</button></article>').join('')+'</div>'+
+      section('Review & follow-up','Help each participant take a meaningful next step.','<div class="section-copy"><ul>'+d.indicators.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul></div>');
+  }
+  function vision(){
+    return heading('Our proposed identity','Vision & strategy','Growing in Christ, Serving the Church, Transforming Society.')+
+      '<div class="two-col"><article class="panel"><span class="eyebrow">Vision</span><h2 style="margin:8px 0">Who we hope to become</h2><div class="section-copy">'+esc(P.vision)+'</div></article><article class="panel"><span class="eyebrow">Mission</span><h2 style="margin:8px 0">What we do together</h2><div class="section-copy">'+esc(P.mission)+'</div></article></div>'+
+      section('One church, a youth-shaped ministry','','<div class="section-copy"><p>'+esc(P.purpose)+'</p></div>')+
+      section('Four pathways','Faith, knowledge, belonging and service.','<div class="pillars">'+P.pillars.map(p=>'<article class="pillar '+p.id+'"><h3>'+esc(p.name)+'</h3><p>'+esc(p.description)+'</p><small>'+esc(p.outcome)+'</small></article>').join('')+'</div>')+
+      section('Programme rhythm','','<div class="adapt-list">'+P.rhythms.map(r=>'<div class="adapt-item"><strong>'+esc(r.name)+'</strong><p>'+esc(r.detail)+'</p></div>').join('')+'</div>')+
+      section('Quarterly growth journey','','<div class="quarter-grid">'+P.quarters.map(q=>'<article class="quarter"><span>'+esc(q.months)+'</span><strong>'+esc(q.label)+'</strong><p>'+esc(q.goal)+'</p><small>'+esc(q.review)+'</small></article>').join('')+'</div>')+
+      section('Proposed evaluation measures','','<div class="adapt-list">'+P.measures.map(m=>'<div class="adapt-item"><strong>'+esc(m.name)+'</strong><p>'+esc(m.target)+'</p><p>'+esc(m.method)+'</p></div>').join('')+'</div>')+
+      section('Care and safeguarding','','<div class="section-copy"><ul>'+P.guardrails.map(g=>'<li>'+esc(g)+'</li>').join('')+'</ul></div>');
+  }
+  function carols(){
+    const c=P.carols,e=events.find(e=>e.id==='E10');
+    return '<header class="program-hero"><span class="eyebrow">Christmas celebration · Proposed</span><h1>'+esc(c.title)+'</h1><p>Join in worship, Scripture, choirs and fellowship as we celebrate the birth of Jesus Christ.</p><div class="tag-row"><span class="hero-tag">'+esc(fullDate(e))+'</span><span class="hero-tag">'+esc(timeRange(e))+' ET</span></div></header>'+
+      notice(c.note,'Subject to approval')+
+      section('Proposed event schedule','Montréal local time. '+esc(e.timeNote||''),'<div class="timeline">'+c.items.map(([time,title,role])=>'<article class="timeline-row"><time>'+esc(time)+'</time><strong>'+esc(title)+'</strong><span class="role">'+esc(role)+'</span></article>').join('')+'<div class="timeline-row"><time>'+esc(fmtTime(e.end))+'</time><strong>Proposed end of fellowship</strong><span class="role">All participants</span></div></div>', '<button class="button secondary small" type="button" onclick="window.print()">Print programme</button>');
+  }
+  function resources(){
+    return heading('Reference centre','Resources & original draft','Trace how the original November–December 2026 proposal informed the 2027 programme. Find the source references and export the public calendar.')+
+      section('Original outline retained','The starting points from the draft and where they appear in 2027.','<div class="adapt-list">'+P.adaptation.map(a=>'<div class="adapt-item"><strong>'+esc(a.original)+'</strong><p>'+esc(a.adapted)+'</p></div>').join('')+'</div>')+
+      section('Reference links','Official church and calendar references; confirm local church timings.','<div class="resource-list">'+P.sources.map(s=>'<a class="resource-item" href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.label)+' ↗</a>').join('')+'</div>')+
+      section('Share or save the public proposal','The downloadable calendar is a set of tentative events, not a booking or official church calendar.','<div class="badge-row"><button type="button" class="button dark" data-go="calendar">Explore calendar</button><button class="button secondary" id="exportCalendar" type="button">Download calendar (.ics)</button><button class="button secondary" id="downloadPlan" type="button">Save public programme (.json)</button></div>')+
+      notice('This is a public, read-only proposal. No registration, youth personal data, attendance records, finances or leadership decision log are collected or exposed.','Privacy');
+  }
+  function render(){
+    const views={overview,calendar,discover,development,vision,carols,resources};
+    $('#view').innerHTML='<div class="view-enter">'+views[state.view]()+'</div>';
+    $$('[data-view]').forEach(b=>{const on=b.dataset.view===state.view;b.classList.toggle('active',on);if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+    document.title='Holy Trinity Youth · '+viewNames[state.view]+' | 2027';
+    if(state.view==='overview')setupMotion();
+    if(state.view==='calendar')refreshCalendar();
+  }
+  function closeMenu(){
+    $('.shell').classList.remove('menu-open');$('#menuButton').setAttribute('aria-expanded','false');$('#mobileBackdrop').hidden=true;
+  }
+  function navigate(view){
+    if(!viewNames[view])view='overview';
+    if(state.view!==view){state.view=view;history.replaceState(null,'','#'+view);render();window.scrollTo(0,0);$('#main').focus({preventScroll:true})}
+    closeMenu();
+  }
+  function setupMotion(){
+    const v=$('#heroVideo'),b=$('#motionToggle');if(!v||!b)return;
+    v.muted=true;v.defaultMuted=true;
+    const update=()=>{b.textContent=state.motionPaused?'▶  Play motion':'Ⅱ  Pause motion';b.setAttribute('aria-label',state.motionPaused?'Play background motion':'Pause background motion')};
+    const apply=()=>{if(state.motionPaused){v.pause();v.removeAttribute('autoplay')}else{v.setAttribute('autoplay','');v.play().catch(()=>{state.motionPaused=true;update()})}update()};
+    b.addEventListener('click',()=>{state.motionPaused=!state.motionPaused;apply()});apply();
+  }
+  function openEvent(id){
+    const e=byId[id];if(!e)return;
+    const w=courseById[id],d=trainingById[id];
+    let details=[['Date',fullDate(e)],['Time',timeRange(e)+' · '+P.schedule.timezoneLabel],['Pathway',pillar(e)],['Format',e.format||e.type],['Intended outcome',e.outcome],['Proposed team / lead',e.lead],['Scripture',e.scripture],['Practical output',d?.output],['Weekly practice',w?.practice],['Discussion',w?.discussion?.join(' • ')]];
+    $('#dialogContent').innerHTML='<div class="tag-row">'+teg(e)+tag('Proposed','proposed')+'</div><h2 id="dialogTitle">'+esc(e.title)+'</h2><dl>'+details.filter(([,v])=>v).map(([k,v])=>'<div><dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl>'+notice((e.timeNote?e.timeNote+' ':'')+(e.joint?'First-Sunday companion reflection; confirm Divine/Communion service clearance. ':'')+'Church leadership, venue and programme confirmation required.','Planning draft')+
+      '<div class="badge-row"><button class="button dark small" type="button" data-calendar-event="'+esc(e.id)+'">Save tentative calendar event</button>'+(e.kind==='course'?goButton('Course curriculum','discover','button secondary small'):e.kind==='training'?goButton('Training track','development','button secondary small'):e.id==='E10'?goButton('Carols Day schedule','carols','button secondary small'):'')+'</div>';
+    $('#eventDialog').showModal();
+  }
+  function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('visible');clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.classList.remove('visible'),2800)}
+  function download(name,content,type){const url=URL.createObjectURL(new Blob([content],{type}));const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+  function foldLine(line){const bytes=new TextEncoder();let chunk='',result=[];for(const c of line){if(bytes.encode(chunk+c).length>73){result.push(chunk);chunk=' '+c}else chunk+=c}result.push(chunk);return result.join('\r\n')}
+  function icsText(items){
+    const safe=s=>String(s??'').replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/,/g,'\\,').replace(/;/g,'\\;');
+    const fmt=(d,t)=>d.replaceAll('-','')+'T'+t.replaceAll(':','')+'00';
+    const result=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Holy Trinity Youth//2027 Public Proposed Programme//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:Holy Trinity Youth 2027 (PROPOSED)','X-WR-TIMEZONE:America/Toronto','BEGIN:VTIMEZONE','TZID:America/Toronto','X-LIC-LOCATION:America/Toronto','BEGIN:DAYLIGHT','TZOFFSETFROM:-0500','TZOFFSETTO:-0400','TZNAME:EDT','DTSTART:19700308T020000','RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU','END:DAYLIGHT','BEGIN:STANDARD','TZOFFSETFROM:-0400','TZOFFSETTO:-0500','TZNAME:EST','DTSTART:19701101T020000','RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU','END:STANDARD','END:VTIMEZONE'];
+    const now=new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
+    for(const e of items)result.push('BEGIN:VEVENT','UID:holy-trinity-youth-2027-'+e.id+'@programme.local','DTSTAMP:'+now,'DTSTART;TZID=America/Toronto:'+fmt(e.date,e.start),'DTEND;TZID=America/Toronto:'+fmt(e.date,e.end),'STATUS:TENTATIVE','SUMMARY:'+safe('[PROPOSED] '+e.title),'DESCRIPTION:'+safe('Planning draft; subject to church approval. '+(e.outcome||'')+' '+(e.scripture?'Scripture: '+e.scripture+'. ':'')), 'END:VEVENT');
+    result.push('END:VCALENDAR');return result.map(foldLine).join('\r\n')+'\r\n';
+  }
+  async function share(){
+    const url=location.href;
+    if(navigator.share){try{await navigator.share({title:'Holy Trinity Youth · 2027 proposed programme',url});return}catch(e){if(e.name==='AbortError')return}}
+    try{await navigator.clipboard.writeText(url);toast('Link copied. Ready to share.')}catch(e){const input=document.createElement('textarea');input.value=url;document.body.append(input);input.select();try{if(document.execCommand('copy'))toast('Link copied. Ready to share.');else toast('Use your browser to copy this page link.')}catch{toast('Use your browser to copy this page link.')}input.remove()}
+  }
+  document.addEventListener('click',ev=>{
+    const b=ev.target.closest('button');if(!b)return;
+    if(b.dataset.view) navigate(b.dataset.view);
+    if(b.dataset.go){if($('#eventDialog').open)$('#eventDialog').close();navigate(b.dataset.go)}
+    if(b.dataset.event)openEvent(b.dataset.event);
+    if(b.dataset.month!==undefined){state.month=Number(b.dataset.month);if(!state.month)state.calendarView='list';render()}
+    if(b.dataset.calview){state.calendarView=b.dataset.calview;if(state.calendarView==='calendar'&&!state.month)state.month=1;render()}
+    if(b.dataset.step){state.month=Math.max(1,Math.min(12,state.month+Number(b.dataset.step)));render()}
+    if(b.dataset.calendarEvent){const e=byId[b.dataset.calendarEvent];if(e){download('holy-trinity-'+e.id+'-proposed.ics',icsText([e]),'text/calendar;charset=utf-8');toast('Tentative calendar event saved.')}}
+    if(b.id==='exportCalendar'){download('holy-trinity-youth-2027-proposed.ics',icsText(events),'text/calendar;charset=utf-8');toast('Proposed calendar downloaded.')}
+    if(b.id==='printCalendar')window.print();
+    if(b.id==='downloadPlan'){download('holy-trinity-youth-2027-public-proposal.json',JSON.stringify(P,null,2),'application/json');toast('Public programme saved.')}
+  });
+  document.addEventListener('input',ev=>{if(ev.target.id==='searchEvents'){state.query=ev.target.value;refreshCalendar()}});
+  document.addEventListener('change',ev=>{if(ev.target.id==='typeFilter'){state.kind=ev.target.value;refreshCalendar()}if(ev.target.id==='pillarFilter'){state.pillar=ev.target.value;refreshCalendar()}});
+  $('#shareButton').addEventListener('click',share);
+  $('#menuButton').addEventListener('click',()=>{const shell=$('.shell'),open=shell.classList.toggle('menu-open');$('#menuButton').setAttribute('aria-expanded',String(open));$('#mobileBackdrop').hidden=!open;if(open)$('[data-view].active')?.focus()});
+  $('#mobileBackdrop').addEventListener('click',closeMenu);
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('.shell').classList.contains('menu-open')){closeMenu();$('#menuButton').focus()}});
+  $('#closeDialog').addEventListener('click',()=>$('#eventDialog').close());
+  $('#eventDialog').addEventListener('click',ev=>{if(ev.target===$('#eventDialog'))$('#eventDialog').close()});
+  window.addEventListener('hashchange',()=>{const view=location.hash.slice(1);if(viewNames[view]&&state.view!==view){state.view=view;render();window.scrollTo(0,0);closeMenu()}});
+  window.matchMedia('(min-width: 821px)').addEventListener('change',e=>{if(e.matches)closeMenu()});
+  const initial=location.hash.slice(1);if(viewNames[initial])state.view=initial;
+  render();
+})();
