@@ -7,9 +7,11 @@
   <meta name="description" content="Ghana Methodist Church · North American Diocese · Youth Development Ministry · Holy Trinity Society. Explore the proposed 2027 programme, Christian foundations and youth development workshops.">
   <title>Holy Trinity Society | Youth Development Ministry 2027</title>
   <link rel="icon" href="./methodist-church.jpeg" type="image/jpeg">
-  <link rel="stylesheet" href="./styles.css?v=20261230-6">
+  <link rel="stylesheet" href="./styles.css?v=20261230-7">
   <script defer src="./data.js?v=20261230-4"></script>
-  <script defer src="./app.js?v=20261230-6"></script>
+  <link rel="stylesheet" href="./bulletin.css?v=20261230-7">
+  <script defer src="./bulletin.js?v=20261230-7"></script>
+  <script defer src="./app.js?v=20261230-7"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -30,6 +32,7 @@
       <button data-view="vision" class="nav-item"><span class="nav-icon" aria-hidden="true">◉</span>Vision &amp; strategy</button>
       <span class="nav-group-label">MINISTRY RESOURCES</span>
       <button data-view="carols" class="nav-item"><span class="nav-icon" aria-hidden="true">♪</span>Carols Day</button>
+      <button data-view="bulletin" class="nav-item"><span class="nav-icon" aria-hidden="true">▧</span>Bulletin Studio</button>
       <button data-view="resources" class="nav-item"><span class="nav-icon" aria-hidden="true">▧</span>Resources</button>
     </nav>
     <div class="sidebar-bottom"><span class="status-dot"></span> Planning draft<br><span class="side-muted">Montréal local time · EST/EDT</span><small>Holy Trinity Society · Montréal<br>2027 public planning draft</small></div>
@@ -47,6 +50,7 @@
 </div>
 <dialog id="eventDialog" class="event-dialog" aria-labelledby="dialogTitle"><div class="dialog-inner"><button class="dialog-close" id="closeDialog" type="button" aria-label="Close event details">×</button><div id="dialogContent"></div></div></dialog>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div id="bulletinPrintRoot" aria-hidden="true"></div>
 <noscript><div class="notice">This public dashboard needs JavaScript to display its programme. Contact the church leadership for the proposal.</div></noscript>
 </body>
 </html>
