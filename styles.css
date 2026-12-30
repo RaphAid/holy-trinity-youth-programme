@@ -200,3 +200,78 @@ body{background:radial-gradient(ellipse at 96% 7%,#eae4d8 0,transparent 37%),rad
 @media(max-width:1000px){.rhythm-symbol{width:32px;height:32px}.rhythm-card{gap:7px;padding:11px 9px}.rhythm-arrow{display:none}}
 @media(max-width:580px){.rhythm-grid{grid-template-columns:1fr;gap:8px;margin:13px 0}.rhythm-card{padding:11px 14px;gap:11px}.rhythm-card strong{font-size:1.13rem}.rhythm-arrow{display:block}.outline-index{display:grid}.outline-index .jump-link{text-align:left}}
 @media print{.outline-index{display:none}.rhythm-card{box-shadow:none}.rhythm-arrow{display:none}}
+
+/* Full-bleed, cinematic motion backdrop. The video IS the hero, not a hidden graphic. */
+.hero.hero-cinematic.hero-video-immersive{
+  --hero-gutter:clamp(19px,3vw,50px);
+  display:flex;align-items:center;isolation:isolate;
+  margin-inline:calc(-1 * var(--hero-gutter));width:calc(100% + 2 * var(--hero-gutter));
+  min-height:clamp(560px,80svh,860px);border-radius:0;
+  background:#182c42 url('./ministry-motion-poster.jpg') center/cover no-repeat;
+  box-shadow:0 25px 50px #0b20322a;
+}
+.hero-video-immersive .hero-bg{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;
+  z-index:-2;filter:none;display:block;
+}
+.hero-video-immersive::after{
+  background:linear-gradient(90deg,rgba(7,19,32,.66) 0%,rgba(8,23,37,.54) 28%,rgba(10,23,34,.27) 64%,rgba(10,23,34,.13) 100%),
+             linear-gradient(0deg,rgba(7,19,32,.35),transparent 25%,transparent 83%,rgba(7,19,32,.18));
+}
+.hero-video-immersive .hero-content{
+  position:relative;z-index:1;width:100%;max-width:850px;
+  padding:clamp(70px,10vh,122px) clamp(30px,6vw,86px);
+}
+.hero-video-immersive .hero-kicker{color:#ffdfa0;text-shadow:0 2px 9px #061323d9}
+.hero-video-immersive .eyebrow,.hero-video-immersive .hero-content>p{color:#fff;text-shadow:0 2px 8px #061323f0}
+.hero-video-immersive h1{
+  font-size:clamp(3.5rem,6.6vw,6.6rem);color:white;
+  text-shadow:0 3px 22px #081525b0,0 1px 2px #091927b3;
+}
+.hero-video-immersive h1 em{color:#ffe0a2}
+.hero-video-immersive .hero-content>p{font-size:clamp(1rem,1.45vw,1.12rem);max-width:560px}
+.hero-video-immersive .button.hero-secondary{background:#102b41b3;border-color:#f2e9dca6}
+.hero-video-immersive .button.hero-secondary:hover{background:#234b6bcc}
+.hero-video-immersive .motion-toggle{
+  position:absolute;top:22px;right:22px;bottom:auto;
+  min-height:44px;padding:10px 16px;font-size:.82rem;
+  background:#0b1c31ba;border:1px solid #ffffff90;backdrop-filter:blur(10px);color:white;
+}
+.hero-video-caption{
+  position:absolute;right:24px;bottom:22px;display:grid;text-align:right;gap:2px;color:white;
+  text-shadow:0 2px 10px #051424,0 1px 3px #051424;z-index:1;
+}
+.hero-video-caption span{font-family:Georgia,serif;font-size:1.14rem;color:#ffe7b6}
+.hero-video-caption small{font-size:.68rem;color:#fff}
+@media(max-width:820px){
+  .hero.hero-cinematic.hero-video-immersive{--hero-gutter:15px;min-height:clamp(540px,72svh,740px)}
+  .hero-video-immersive .hero-content{padding:70px 28px 88px}
+  .hero-video-immersive h1{font-size:clamp(3.2rem,7.7vw,5.3rem)}
+  .hero-video-immersive .motion-toggle{top:16px;right:16px}
+  .hero-video-caption{bottom:16px;right:18px}
+}
+@media(max-width:580px){
+  .hero.hero-cinematic.hero-video-immersive{min-height:clamp(550px,77svh,790px);align-items:center}
+  .hero-video-immersive .hero-bg{object-position:50% center}
+  .hero-video-immersive::after{
+    background:linear-gradient(90deg,rgba(6,18,31,.57),rgba(7,20,33,.36) 70%,rgba(7,20,33,.22)),
+               linear-gradient(0deg,rgba(5,16,30,.42),transparent 23%,transparent 77%,rgba(5,16,30,.22));
+  }
+  .hero-video-immersive .hero-content{padding:76px 23px 86px}
+  .hero-video-immersive h1{font-size:clamp(3.1rem,10.6vw,4.2rem);line-height:1}
+  .hero-video-immersive .hero-content>p{font-size:1rem}
+  .hero-video-immersive .motion-toggle{top:14px;right:14px;min-height:42px;font-size:.75rem;padding:8px 12px}
+  .hero-video-immersive .hero-actions{gap:10px;max-width:390px}
+  .hero-video-caption span{font-size:1rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-video-immersive .hero-bg{display:none}
+  /* Respect reduced motion by default. An explicit Play action temporarily opts in. */
+  .shell:not(.motion-off) .hero-video-immersive .hero-bg{display:block}
+}
+@media print{
+  .hero.hero-cinematic.hero-video-immersive{margin:0;width:100%;background:#fff;min-height:0;display:block;border:0;box-shadow:none}
+  .hero-video-immersive .hero-bg,.hero-video-caption,.hero-video-immersive::after{display:none!important}
+  .hero-video-immersive .hero-content{padding:18px;color:#172c40}
+  .hero-video-immersive h1,.hero-video-immersive h1 em,.hero-video-immersive .hero-content>p,.hero-video-immersive .eyebrow{color:#172c40;text-shadow:none}
+}
