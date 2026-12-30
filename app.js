@@ -11,7 +11,9 @@
   const courseById=Object.fromEntries(P.newcomer.weeks.map(e=>[e.id,e]));
   const trainingById=Object.fromEntries(P.development.events.map(e=>[e.id,e]));
   const pillarById=Object.fromEntries(P.pillars.map(p=>[p.id,p]));
-  const viewNames={overview:'Overview',calendar:'Annual calendar',discover:'Discover Jesus',development:'Grow & lead',vision:'Vision & strategy',carols:'Carols Day',resources:'Resources'};
+  const BASE_URL='https://raphaid.github.io/holy-trinity-youth-programme/';
+  const CALENDAR_URL=BASE_URL+'calendar.ics';
+  const viewNames={overview:'Overview',calendar:'Annual calendar',reminders:'Calendar & reminders',discover:'Discover Jesus',development:'Grow & lead',vision:'Vision & strategy',carols:'Carols Day',resources:'Resources'};
   const kindLabels={sunday:'Sunday worship',course:'Discover Jesus',training:'Training / career',special:'Special programme'};
   const shortKind={sunday:'Youth worship',course:'Jesus course',training:'Training',special:'Special'};
   const state={view:'overview',month:1,query:'',kind:'all',pillar:'all',calendarView:'calendar',motionPaused:window.matchMedia('(prefers-reduced-motion: reduce)').matches};
@@ -40,8 +42,9 @@
   function overview(){
     const counts={sunday:events.filter(e=>e.kind==='sunday').length,special:events.filter(e=>e.kind!=='sunday').length};
     const pillarIcons=['✧','◇','◎','↗'];
-    return '<section class="hero"><video class="hero-bg" id="heroVideo" loop muted playsinline preload="metadata" poster="./dawn-poster.jpg" aria-hidden="true"><source src="./dawn.mp4" type="video/mp4"></video><div class="hero-content"><div class="eyebrow">A year of purpose · Holy Trinity Montréal</div><h1>Rooted in Christ.<br><em>Ready for life.</em></h1><p>'+esc(P.theme)+'. A proposed annual journey of faith, friendship, learning and service for every young person.</p><div class="hero-actions">'+goButton('Explore programme','calendar','button primary')+goButton('Discover Jesus','discover','button hero-secondary')+'</div></div><button id="motionToggle" type="button" class="motion-toggle" aria-label="Pause background motion">Ⅱ &nbsp; Pause motion</button></section>'+
+    return '<div class="church-identity"><div class="identity-logos"><img src="./methodist-church.jpeg" alt="Ghana Methodist Church original logo"><img src="./north-america-diocese.jpeg" alt="North America Diocese original seal"></div><div class="identity-text"><span>Ghana Methodist Church</span><span>North American Diocese</span><span>Youth Development Ministry</span><strong>Holy Trinity Society</strong><small>Montréal</small></div></div><section class="hero"><video class="hero-bg" id="heroVideo" loop muted playsinline preload="metadata" poster="./dawn-poster.jpg" aria-hidden="true"><source src="./dawn.mp4" type="video/mp4"></video><div class="hero-content"><div class="eyebrow">A year of purpose · Holy Trinity Montréal</div><h1>Rooted in Christ.<br><em>Ready for life.</em></h1><p>'+esc(P.theme)+'. A proposed annual journey of faith, friendship, learning and service for every young person.</p><div class="hero-actions">'+goButton('Explore programme','calendar','button primary')+goButton('Discover Jesus','discover','button hero-secondary')+goButton('Calendar & reminders','reminders','button hero-secondary')+'</div></div><button id="motionToggle" type="button" class="motion-toggle" aria-label="Pause background motion">Ⅱ &nbsp; Pause motion</button></section>'+
       '<div class="metrics-grid">'+metric('Sunday sessions','Weekly discipleship',counts.sunday,'#427bab')+metric('Special activities','Including course & training',counts.special,'#b78a45')+metric('Discover Jesus','Annual six-week journey',P.newcomer.weeks.length,'#8b5999')+metric('Grow & lead','Hands-on training events',P.development.events.length,'#338270')+'</div>'+
+      '<section class="calendar-promo"><div><span class="eyebrow">Make time for what matters</span><h2>Keep the youth programme in your calendar.</h2><p>Download all 75 tentative activities, subscribe for updates, or set your own reminders.</p></div>'+goButton('Get calendar & reminders','reminders','button dark')+'</section>'+
       '<div class="shortcuts"><article class="feature discover"><span class="eyebrow">New to faith?</span><h3>Discover Jesus</h3><p>A six-week welcome for new believers, newcomers and anyone with questions about Jesus.</p>'+goButton('Explore curriculum','discover','button primary small')+'</article><article class="feature skills"><span class="eyebrow">Learn by doing</span><h3>Personal development, leadership &amp; career</h3><p>Practical workshops, mentoring and networking to help youth thrive in church and everyday life.</p>'+goButton('Explore training','development','button primary small')+'</article></div>'+
       section('Four pathways. One mission.','The heart of our proposed youth ministry strategy.','<div class="pillars">'+P.pillars.map((p,i)=>'<article class="pillar '+esc(p.id)+'"><span class="pillar-icon" aria-hidden="true">'+pillarIcons[i]+'</span><h3>'+esc(p.name)+'</h3><p>'+esc(p.description)+'</p><small>'+esc(p.outcome)+'</small></article>').join('')+'</div>',goButton('Vision & strategy','vision','button secondary small'))+
       section('The quarterly journey','From faith foundations to Christian service.','<div class="quarter-grid">'+P.quarters.map(q=>'<article class="quarter"><span>'+esc(q.months)+'</span><strong>'+esc(q.label)+'</strong><p>'+esc(q.goal)+'</p><small>'+esc(q.review)+'</small></article>').join('')+'</div>')+
@@ -52,13 +55,29 @@
     return heading('2027 programme · Montréal local time','Annual calendar','Explore the full year of worship, Bible study, fellowship, outreach, the annual Discover Jesus course and practical skills training.')+
       '<div class="stat-strip"><div class="stat-pill"><strong>'+events.length+'</strong><small>Planned activities</small></div><div class="stat-pill"><strong>'+clashes+'</strong><small>Internal overlaps</small></div><div class="stat-pill"><strong>ET</strong><small>Montréal EST/EDT</small></div></div>'+
       notice(P.schedule.rule+' '+P.schedule.sunday,'Proposed, not confirmed')+
-      '<section class="panel"><div class="section-title"><div><h2>Find a programme</h2><p>Browse by month, topic or ministry pathway.</p></div><div class="badge-row"><button class="button secondary small" id="exportCalendar" type="button">Export ICS</button><button class="button secondary small" id="printCalendar" type="button">Print</button></div></div>'+
+      '<section class="calendar-promo compact"><div><h2>Add the programme to your calendar</h2><p>Download or subscribe in Google Calendar and Outlook. Check reminders after importing.</p></div>'+goButton('Calendar & reminders','reminders','button dark')+'</section>'+
+      '<section class="panel"><div class="section-title"><div><h2>Find a programme</h2><p>Browse by month, topic or ministry pathway.</p></div><div class="badge-row"><button class="button secondary small" id="exportVisibleCalendar" type="button">Export visible (.ics)</button><button class="button secondary small" id="printCalendar" type="button">Print</button></div></div>'+
       '<div class="toolbar"><div class="field wide"><label for="searchEvents">SEARCH PROGRAMME</label><input id="searchEvents" type="search" placeholder="Try career, prayer or Jesus" value="'+esc(state.query)+'"></div>'+
       '<div class="field"><label for="typeFilter">PROGRAMME TYPE</label><select id="typeFilter"><option value="all">All programmes</option>'+Object.entries(kindLabels).map(([k,v])=>'<option value="'+k+'" '+(k===state.kind?'selected':'')+'>'+esc(v)+'</option>').join('')+'</select></div>'+
       '<div class="field"><label for="pillarFilter">PATHWAY</label><select id="pillarFilter"><option value="all">All pathways</option>'+P.pillars.map(p=>'<option value="'+esc(p.id)+'" '+(state.pillar===p.id?'selected':'')+'>'+esc(p.name)+'</option>').join('')+'</select></div></div>'+
       '<div class="month-tabs" role="group" aria-label="Choose month"><button class="month-tab '+(state.month===0?'active':'')+'" data-month="0" aria-pressed="'+(state.month===0)+'">All year</button>'+months.map(m=>'<button class="month-tab '+(m.number===state.month?'active':'')+'" data-month="'+m.number+'" aria-pressed="'+(m.number===state.month)+'">'+esc(m.month.slice(0,3))+'</button>').join('')+'</div>'+
       '<div class="view-toggle" role="group" aria-label="Calendar display"><button data-calview="calendar" type="button" class="'+(state.calendarView==='calendar'&&state.month?'active':'')+'" aria-pressed="'+(state.calendarView==='calendar'&&!!state.month)+'">▦ Calendar</button><button data-calview="list" type="button" class="'+(state.calendarView==='list'||!state.month?'active':'')+'" aria-pressed="'+(state.calendarView==='list'||!state.month)+'">☷ List</button></div><div id="calendarResults"></div></section>'+
       section('Time coordination','How the proposed schedule was built.','<div class="section-copy"><p><strong>Sunday youth worship:</strong> '+esc(P.schedule.sunday)+'</p><p><strong>Discover Jesus:</strong> '+esc(P.schedule.course)+'</p><p><strong>Training workshops:</strong> '+esc(P.schedule.training)+'</p><p><strong>Whole-church coordination:</strong> '+esc(P.schedule.buffer)+'</p></div>');
+  }
+  function reminderControls(prefix){
+    return '<fieldset class="reminder-options"><legend>Reminder preferences for downloaded events</legend><label><input type="checkbox" id="'+prefix+'Day" checked> 1 day before</label><label><input type="checkbox" id="'+prefix+'Hour" checked> 1 hour before</label><p class="small-note">Calendar apps may ignore these preferences. Verify notifications in your own calendar after importing.</p></fieldset>';
+  }
+  function selectedAlarms(prefix){
+    return [$('#'+prefix+'Day')?.checked?'-P1D':null,$('#'+prefix+'Hour')?.checked?'-PT1H':null].filter(Boolean);
+  }
+  function reminders(){
+    const options=[['all','All 75 programme items'],...Object.entries(kindLabels).map(([k,v])=>[k,v+' ('+events.filter(e=>e.kind===k).length+')'])];
+    const url=CALENDAR_URL;
+    return '<header class="program-hero"><span class="eyebrow">Stay connected · 2027 planning draft</span><h1>Calendar &amp; reminders</h1><p>Bring the proposed youth programme into your own calendar. Import a snapshot, subscribe for updates, or add a single event to Google Calendar or Outlook.</p><div class="tag-row"><span class="hero-tag">75 proposed events</span><span class="hero-tag">Montréal time (EST/EDT)</span><span class="hero-tag">1-day &amp; 1-hour reminders</span></div></header>'+
+      notice('These are proposed events, not confirmed bookings or invitations. Your calendar app controls notifications; subscribed-calendar updates can be delayed. Verify the latest programme and your reminder settings.','Before you add')+
+      '<section class="panel"><div class="section-title"><div><h2>1. Download a calendar file</h2><p>Import a snapshot into your phone, Google Calendar, Outlook or Apple Calendar.</p></div></div><div class="calendar-download"><div class="field"><label for="downloadTrack">PROGRAMME SELECTION</label><select id="downloadTrack">'+options.map(([k,v])=>'<option value="'+esc(k)+'">'+esc(v)+'</option>').join('')+'</select></div>'+reminderControls('full')+'<div class="badge-row"><button class="button dark" id="downloadSelected" type="button">Download selected (.ics)</button><a class="button secondary" href="./calendar.ics" download="holy-trinity-society-2027-proposed.ics">Full programme (.ics)</a></div><p class="small-note">The full file always contains all 75 events and both default reminders. Imported files do not refresh when the programme changes. Avoid repeated imports into the same calendar to reduce duplicate entries.</p></div></section>'+
+      '<section class="panel"><div class="section-title"><div><h2>2. Subscribe for programme updates</h2><p>Use the public calendar URL to follow the full proposed schedule. Subscription is read-only.</p></div></div><label class="subscribe-label" for="subscriptionUrl">Public calendar subscription link</label><div class="subscription-row"><input id="subscriptionUrl" type="url" readonly value="'+esc(url)+'"><button type="button" class="button dark" id="copySubscription">Copy link</button></div><div class="calendar-platforms"><article class="platform-card"><div class="platform-top"><span class="platform-icon google-mark" aria-hidden="true">G</span><div><h3>Google Calendar</h3><small>Subscribe from a computer browser</small></div></div><ol><li>Open Google Calendar on a computer.</li><li>Next to Other calendars, select the + button, then From URL.</li><li>Paste the copied link and select Add calendar.</li></ol><div class="badge-row"><a class="button secondary small" href="https://calendar.google.com/calendar/" target="_blank" rel="noopener noreferrer">Open Google Calendar ↗</a><a class="inline-link" href="https://support.google.com/calendar/answer/37100" target="_blank" rel="noopener noreferrer">Google instructions ↗</a></div></article><article class="platform-card"><div class="platform-top"><span class="platform-icon outlook-mark" aria-hidden="true">O</span><div><h3>Outlook</h3><small>Subscribe from Outlook on the web</small></div></div><ol><li>Open the Calendar tab in Outlook on the web.</li><li>Select Add calendar, then Subscribe from web.</li><li>Paste the copied link, name the calendar and import/save.</li></ol><div class="badge-row"><a class="button secondary small" href="https://outlook.live.com/calendar/" target="_blank" rel="noopener noreferrer">Open Outlook Calendar ↗</a><a class="inline-link" href="https://support.microsoft.com/en-us/outlook/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web" target="_blank" rel="noopener noreferrer">Microsoft instructions ↗</a></div></article></div><p class="small-note">Subscriptions may take hours or more than a day to refresh. On Google, adding a new subscription requires a computer browser. Depending on your app/account, subscriptions may not support event alerts. If needed, use an imported or individually saved event to set personal reminders.</p></section>'+
+      section('3. Confirm your notifications','Notifications are managed by the calendar app, not by this dashboard.','<div class="section-copy"><ul><li>Open an imported or individually saved event and check its notification settings.</li><li>Add a reminder 1 day before and another 1 hour before, if your calendar supports both.</li><li>Allow notifications in your device or browser settings. For subscription calendars, use calendar-level notifications when your app offers them.</li></ul><p><a href="https://support.google.com/calendar/answer/37242" target="_blank" rel="noopener noreferrer">Google Calendar notification help ↗</a></p></div>');
   }
   function filtered(){
     let q=state.query.trim().toLowerCase();
@@ -112,18 +131,49 @@
       notice(c.note,'Subject to approval')+
       section('Proposed event schedule','Montréal local time. '+esc(e.timeNote||''),'<div class="timeline">'+c.items.map(([time,title,role])=>'<article class="timeline-row"><time>'+esc(time)+'</time><strong>'+esc(title)+'</strong><span class="role">'+esc(role)+'</span></article>').join('')+'<div class="timeline-row"><time>'+esc(fmtTime(e.end))+'</time><strong>Proposed end of fellowship</strong><span class="role">All participants</span></div></div>', '<button class="button secondary small" type="button" onclick="window.print()">Print programme</button>');
   }
+  function outlineTime(minute){
+    const hh=Math.floor(minute/60)%24, mm=minute%60;
+    return fmtTime(String(hh).padStart(2,'0')+':'+String(mm).padStart(2,'0'))+(minute>=1440?' (next day)':'');
+  }
+  function outlineDetails(o){
+    let minute=o.start.split(':').map(Number).reduce((h,m)=>h*60+m);
+    const start=minute;
+    const rows=o.items.map(i=>{const from=minute;minute+=i.duration;return {...i,from:outlineTime(from),to:outlineTime(minute)}});
+    return {rows,total:minute-start,range:outlineTime(start)+' – '+outlineTime(minute)};
+  }
+  function outlineTable(o){
+    const {rows}=outlineDetails(o);
+    return '<div class="outline-table"><table><thead><tr><th scope="col">Time · Montréal</th><th scope="col">Order of service</th><th scope="col">Suggested lead</th></tr></thead><tbody>'+rows.map(r=>'<tr><td><strong>'+esc(r.from)+' – '+esc(r.to)+'</strong><small>'+r.duration+' min</small></td><td><strong>'+esc(r.activity)+'</strong><p>'+esc(r.notes)+'</p></td><td>'+esc(r.lead)+'</td></tr>').join('')+'</tbody></table></div>';
+  }
+  function serviceOutlines(){
+    return '<section class="panel outline-section"><div class="section-title"><div><h2>Reusable worship & prayer outlines</h2><p>Practical reference templates for preparing a Sunday youth gathering, first-Sunday Communion companion and half-night prayer meeting.</p></div></div>'+notice('These templates are not booked events and do not add dates to the annual calendar. Leaders update the master outlines in their private ministry workspace. This public reference is read-only.','Leader reference')+'<div class="outline-list">'+(P.serviceOutlines||[]).map(o=>{
+      const d=outlineDetails(o);return '<article class="outline-card" data-outline-card="'+esc(o.id)+'"><header><div class="eyebrow">Reusable planning template</div><h3>'+esc(o.name)+'</h3><div class="tag-row">'+tag(d.total+' minutes','training')+tag(d.range+' · Montréal (ET)','proposed')+'</div><p>'+esc(o.context)+'</p><div class="badge-row"><button type="button" class="button dark small" data-print-outline="'+esc(o.id)+'">Print outline</button><button type="button" class="button secondary small" data-download-outline="'+esc(o.id)+'">Download printable copy (.html)</button></div></header><details open><summary>Order of service · '+d.rows.length+' segments</summary>'+outlineTable(o)+'</details></article>';
+    }).join('')+'</div></section>';
+  }
+  function printOutline(id){
+    const card=document.querySelector('[data-outline-card="'+id+'"]');
+    if(!card)return;
+    const details=card.querySelector('details'),wasOpen=details.open;
+    details.open=true;card.classList.add('outline-print-target');document.body.classList.add('printing-outline');
+    try{window.print()}finally{document.body.classList.remove('printing-outline');card.classList.remove('outline-print-target');details.open=wasOpen}
+  }
+  function outlineFile(o){
+    const d=outlineDetails(o);
+    return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(o.name)+'</title><style>body{font:14px/1.5 system-ui,sans-serif;color:#172c3d;margin:32px auto;padding:0 16px;max-width:900px}h1{font-size:24px}table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:top;border-bottom:1px solid #aabcc6;padding:10px}th{background:#e6edf2}td p{margin:4px 0}td small{display:block;color:#476477}tr{break-inside:avoid}@media print{button{display:none}body{margin:0;padding:0}@page{margin:13mm}}@media(max-width:600px){body{margin:15px auto}th,td{padding:6px;font-size:12px}}</style></head><body><header><strong>Ghana Methodist Church</strong><br>North American Diocese<br>Youth Development Ministry<br>Holy Trinity Society · Montréal</header><h1>'+esc(o.name)+'</h1><p><strong>'+esc(d.range)+' · Montréal (ET) · '+d.total+' minutes</strong></p><p>'+esc(o.context)+'</p><p>Public reusable planning template. Not a booked event. Master updates belong in the private ministry workspace.</p><button onclick="window.print()">Print / Save PDF</button>'+outlineTable(o)+'</body></html>';
+  }
   function resources(){
-    return heading('Reference centre','Resources & original draft','Trace how the original November–December 2026 proposal informed the 2027 programme. Find the source references and export the public calendar.')+
+    return heading('Reference centre','Resources & original draft','Trace how the original November–December 2026 proposal informed the 2027 programme. Find reusable worship and prayer templates, source references and the public calendar.')+
+      serviceOutlines()+
       section('Original outline retained','The starting points from the draft and where they appear in 2027.','<div class="adapt-list">'+P.adaptation.map(a=>'<div class="adapt-item"><strong>'+esc(a.original)+'</strong><p>'+esc(a.adapted)+'</p></div>').join('')+'</div>')+
       section('Reference links','Official church and calendar references; confirm local church timings.','<div class="resource-list">'+P.sources.map(s=>'<a class="resource-item" href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.label)+' ↗</a>').join('')+'</div>')+
-      section('Share or save the public proposal','The downloadable calendar is a set of tentative events, not a booking or official church calendar.','<div class="badge-row"><button type="button" class="button dark" data-go="calendar">Explore calendar</button><button class="button secondary" id="exportCalendar" type="button">Download calendar (.ics)</button><button class="button secondary" id="downloadPlan" type="button">Save public programme (.json)</button></div>')+
+      section('Share or save the public proposal','The downloadable calendar is a set of tentative events, not a booking or official church calendar.','<div class="badge-row"><button type="button" class="button dark" data-go="calendar">Explore calendar</button><button class="button secondary" data-go="reminders" type="button">Calendar &amp; reminders</button><button class="button secondary" id="downloadPlan" type="button">Save public programme (.json)</button></div>')+
       notice('This is a public, read-only proposal. No registration, youth personal data, attendance records, finances or leadership decision log are collected or exposed.','Privacy');
   }
   function render(){
-    const views={overview,calendar,discover,development,vision,carols,resources};
+    const views={overview,calendar,reminders,discover,development,vision,carols,resources};
     $('#view').innerHTML='<div class="view-enter">'+views[state.view]()+'</div>';
     $$('[data-view]').forEach(b=>{const on=b.dataset.view===state.view;b.classList.toggle('active',on);if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
-    document.title='Holy Trinity Youth · '+viewNames[state.view]+' | 2027';
+    document.title='Holy Trinity Society · '+viewNames[state.view]+' | 2027';
     if(state.view==='overview')setupMotion();
     if(state.view==='calendar')refreshCalendar();
   }
@@ -147,19 +197,62 @@
     const w=courseById[id],d=trainingById[id];
     let details=[['Date',fullDate(e)],['Time',timeRange(e)+' · '+P.schedule.timezoneLabel],['Pathway',pillar(e)],['Format',e.format||e.type],['Intended outcome',e.outcome],['Proposed team / lead',e.lead],['Scripture',e.scripture],['Practical output',d?.output],['Weekly practice',w?.practice],['Discussion',w?.discussion?.join(' • ')]];
     $('#dialogContent').innerHTML='<div class="tag-row">'+teg(e)+tag('Proposed','proposed')+'</div><h2 id="dialogTitle">'+esc(e.title)+'</h2><dl>'+details.filter(([,v])=>v).map(([k,v])=>'<div><dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl>'+notice((e.timeNote?e.timeNote+' ':'')+(e.joint?'First-Sunday companion reflection; confirm Divine/Communion service clearance. ':'')+'Church leadership, venue and programme confirmation required.','Planning draft')+
-      '<div class="badge-row"><button class="button dark small" type="button" data-calendar-event="'+esc(e.id)+'">Save tentative calendar event</button>'+(e.kind==='course'?goButton('Course curriculum','discover','button secondary small'):e.kind==='training'?goButton('Training track','development','button secondary small'):e.id==='E10'?goButton('Carols Day schedule','carols','button secondary small'):'')+'</div>';
+      '<div class="divider"></div><h3>Add this event to your calendar</h3>'+reminderControls('event')+
+      '<div class="badge-row"><button class="button dark small" type="button" data-calendar-event="'+esc(e.id)+'">Download event (.ics)</button><a class="button secondary small" href="'+esc(googleEventLink(e))+'" target="_blank" rel="noopener noreferrer">Google Calendar draft ↗</a><a class="button secondary small" href="'+esc(outlookEventLink(e))+'" target="_blank" rel="noopener noreferrer">Outlook event draft ↗</a></div><p class="small-note">Google and Outlook links open prefilled event drafts. Review before saving; set reminders manually. The dashboard does not create events in your account.</p>'+
+      '<div class="badge-row">'+(e.kind==='course'?goButton('Course curriculum','discover','button secondary small'):e.kind==='training'?goButton('Training track','development','button secondary small'):e.id==='E10'?goButton('Carols Day schedule','carols','button secondary small'):'')+'</div>';
     $('#eventDialog').showModal();
   }
   function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('visible');clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.classList.remove('visible'),2800)}
   function download(name,content,type){const url=URL.createObjectURL(new Blob([content],{type}));const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
   function foldLine(line){const bytes=new TextEncoder();let chunk='',result=[];for(const c of line){if(bytes.encode(chunk+c).length>73){result.push(chunk);chunk=' '+c}else chunk+=c}result.push(chunk);return result.join('\r\n')}
-  function icsText(items){
+  function localUtc(date,time){
+    // Convert Montréal wall time to an absolute instant; Intl uses IANA DST.
+    const [year,month,day]=date.split('-').map(Number),[hour,minute]=time.split(':').map(Number);
+    const wall=Date.UTC(year,month-1,day,hour,minute);
+    let utc=wall;
+    const tz=new Intl.DateTimeFormat('en-US',{timeZone:'America/Toronto',timeZoneName:'longOffset'});
+    for(let i=0;i<3;i++){
+      const offset=tz.formatToParts(new Date(utc)).find(p=>p.type==='timeZoneName')?.value||'';
+      const m=offset.match(/^GMT([+-])(\d{2}):(\d{2})$/);
+      if(!m)throw new Error('Unable to determine Montréal time-zone offset');
+      const mins=(Number(m[2])*60+Number(m[3]))*(m[1]==='-'?-1:1);
+      const corrected=wall-mins*60000;
+      if(corrected===utc)break;utc=corrected;
+    }
+    return new Date(utc);
+  }
+  const utcICS=(d,t)=>localUtc(d,t).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
+  function calendarDescription(e){
+    return 'Ghana Methodist Church · North American Diocese · Youth Development Ministry · Holy Trinity Society (Montréal). Planning draft; subject to church approval. '+(e.outcome||'')+' '+(e.scripture?'Scripture: '+e.scripture+'. ':'')+'Programme: '+BASE_URL+'#calendar';
+  }
+  function googleEventLink(e){
+    const params=new URLSearchParams({action:'TEMPLATE',text:'[PROPOSED] '+e.title,dates:utcICS(e.date,e.start)+'/'+utcICS(e.date,e.end),ctz:'America/Toronto',details:calendarDescription(e)});
+    return 'https://calendar.google.com/calendar/render?'+params.toString();
+  }
+  function outlookEventLink(e){
+    const params=new URLSearchParams({path:'/calendar/action/compose',rru:'addevent',subject:'[PROPOSED] '+e.title,startdt:localUtc(e.date,e.start).toISOString(),enddt:localUtc(e.date,e.end).toISOString(),body:calendarDescription(e)});
+    return 'https://outlook.live.com/calendar/0/deeplink/compose?'+params.toString();
+  }
+  function icsText(items,alarms=['-P1D','-PT1H']){
     const safe=s=>String(s??'').replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/,/g,'\\,').replace(/;/g,'\\;');
-    const fmt=(d,t)=>d.replaceAll('-','')+'T'+t.replaceAll(':','')+'00';
-    const result=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Holy Trinity Youth//2027 Public Proposed Programme//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:Holy Trinity Youth 2027 (PROPOSED)','X-WR-TIMEZONE:America/Toronto','BEGIN:VTIMEZONE','TZID:America/Toronto','X-LIC-LOCATION:America/Toronto','BEGIN:DAYLIGHT','TZOFFSETFROM:-0500','TZOFFSETTO:-0400','TZNAME:EDT','DTSTART:19700308T020000','RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU','END:DAYLIGHT','BEGIN:STANDARD','TZOFFSETFROM:-0400','TZOFFSETTO:-0500','TZNAME:EST','DTSTART:19701101T020000','RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU','END:STANDARD','END:VTIMEZONE'];
-    const now=new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
-    for(const e of items)result.push('BEGIN:VEVENT','UID:holy-trinity-youth-2027-'+e.id+'@programme.local','DTSTAMP:'+now,'DTSTART;TZID=America/Toronto:'+fmt(e.date,e.start),'DTEND;TZID=America/Toronto:'+fmt(e.date,e.end),'STATUS:TENTATIVE','SUMMARY:'+safe('[PROPOSED] '+e.title),'DESCRIPTION:'+safe('Planning draft; subject to church approval. '+(e.outcome||'')+' '+(e.scripture?'Scripture: '+e.scripture+'. ':'')), 'END:VEVENT');
+    // No METHOD: this is an ordinary downloadable/subscription calendar, not an invitation.
+    // All instants are UTC, calculated from the programme's America/Toronto wall times.
+    const result=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Ghana Methodist Church//Holy Trinity Society Youth Development Ministry 2027//EN','CALSCALE:GREGORIAN','X-WR-CALNAME:Holy Trinity Society Youth Development Ministry 2027 (PROPOSED)','X-WR-TIMEZONE:America/Toronto','X-PUBLISHED-TTL:PT12H'];
+    const publishedStamp='20261230T000000Z';
+    for(const e of items){
+      result.push('BEGIN:VEVENT','UID:holy-trinity-youth-2027-'+e.id+'@programme.local','DTSTAMP:'+publishedStamp,'SEQUENCE:0','DTSTART:'+utcICS(e.date,e.start),'DTEND:'+utcICS(e.date,e.end),'STATUS:TENTATIVE','TRANSP:TRANSPARENT','SUMMARY:'+safe('[PROPOSED] '+e.title),'DESCRIPTION:'+safe(calendarDescription(e)));
+      for(const alarm of [...new Set(alarms)].filter(a=>a==='-P1D'||a==='-PT1H')){
+        result.push('BEGIN:VALARM','ACTION:DISPLAY','TRIGGER:'+alarm,'DESCRIPTION:'+safe('Proposed programme reminder: '+e.title),'END:VALARM');
+      }
+      result.push('END:VEVENT');
+    }
     result.push('END:VCALENDAR');return result.map(foldLine).join('\r\n')+'\r\n';
+  }
+  async function copySubscription(){
+    try{await navigator.clipboard.writeText(CALENDAR_URL);toast('Subscription link copied.')}catch(e){
+      const input=$('#subscriptionUrl');if(input){input.focus();input.select();try{if(document.execCommand('copy')){toast('Subscription link copied.');return}}catch{}}
+      toast('Link selected. Copy it using your device’s copy command.');
+    }
   }
   async function share(){
     const url=location.href;
@@ -174,9 +267,13 @@
     if(b.dataset.month!==undefined){state.month=Number(b.dataset.month);if(!state.month)state.calendarView='list';render()}
     if(b.dataset.calview){state.calendarView=b.dataset.calview;if(state.calendarView==='calendar'&&!state.month)state.month=1;render()}
     if(b.dataset.step){state.month=Math.max(1,Math.min(12,state.month+Number(b.dataset.step)));render()}
-    if(b.dataset.calendarEvent){const e=byId[b.dataset.calendarEvent];if(e){download('holy-trinity-'+e.id+'-proposed.ics',icsText([e]),'text/calendar;charset=utf-8');toast('Tentative calendar event saved.')}}
-    if(b.id==='exportCalendar'){download('holy-trinity-youth-2027-proposed.ics',icsText(events),'text/calendar;charset=utf-8');toast('Proposed calendar downloaded.')}
+    if(b.dataset.calendarEvent){const e=byId[b.dataset.calendarEvent];if(e){download('holy-trinity-'+e.id+'-proposed.ics',icsText([e],selectedAlarms('event')),'text/calendar;charset=utf-8');toast('Tentative calendar event downloaded.')}}
+    if(b.id==='exportVisibleCalendar'){const items=filtered();if(!items.length){toast('No matching events to export.')}else{download('holy-trinity-youth-2027-filtered.ics',icsText(items),'text/calendar;charset=utf-8');toast(items.length+' tentative events downloaded.')}}
+    if(b.id==='downloadSelected'){const selection=$('#downloadTrack')?.value||'all';const items=selection==='all'?events:events.filter(e=>e.kind===selection);download('holy-trinity-youth-2027-'+selection+'-proposed.ics',icsText(items,selectedAlarms('full')),'text/calendar;charset=utf-8');toast(items.length+' tentative events downloaded.')}
+    if(b.id==='copySubscription')copySubscription();
     if(b.id==='printCalendar')window.print();
+    if(b.dataset.printOutline)printOutline(b.dataset.printOutline);
+    if(b.dataset.downloadOutline){const o=P.serviceOutlines.find(o=>o.id===b.dataset.downloadOutline);if(o){download('holy-trinity-'+o.id+'-outline.html',outlineFile(o),'text/html;charset=utf-8');toast('Printable outline downloaded.')}}
     if(b.id==='downloadPlan'){download('holy-trinity-youth-2027-public-proposal.json',JSON.stringify(P,null,2),'application/json');toast('Public programme saved.')}
   });
   document.addEventListener('input',ev=>{if(ev.target.id==='searchEvents'){state.query=ev.target.value;refreshCalendar()}});

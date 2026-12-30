@@ -11,3 +11,72 @@
 
 .cell-short{display:none}
 @media(max-width:580px){.cell-short{display:inline}.event-chip .cell-long{display:none}}
+
+/* Church identity and calendar/reminders hub */
+.brand{align-items:flex-start;flex-direction:column;gap:9px;padding-bottom:17px}
+.brand-logos:empty{display:none}
+.brand-logos{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.brand-logos img{width:39px;height:39px;object-fit:contain;border-radius:4px;background:#fff;padding:2px}
+.brand-hierarchy{display:grid;gap:3px;line-height:1.35}
+.brand-hierarchy strong{font-size:.86rem!important;letter-spacing:0!important;color:#fff}
+.brand-hierarchy>span{font-size:.77rem!important;color:#c3d2df!important;font-weight:600!important}
+.brand-hierarchy small{font-size:.65rem;color:#8da8be;letter-spacing:.14em;margin-top:4px;font-weight:750}
+.church-identity{display:flex;flex-wrap:wrap;align-items:center;gap:5px 10px;font-size:.72rem;color:#4e6576;font-weight:650;padding:3px 0 12px}
+.church-identity span:not(:first-child)::before,.church-identity strong::before{content:"·";color:#9eb1bf;margin-right:10px}
+.church-identity strong{color:#203c54}
+.church-identity small{font-size:.68rem;margin-left:auto;color:#708999;letter-spacing:.08em;text-transform:uppercase}
+.footer-hierarchy{display:grid;gap:1px;font-weight:650;margin-bottom:8px}
+.calendar-promo{display:flex;justify-content:space-between;align-items:center;gap:18px;margin:20px 0;padding:20px 23px;border:1px solid #cbdfe8;border-radius:17px;background:linear-gradient(135deg,#e8f4f8,#fafcfd 80%)}
+.calendar-promo h2{font-size:1.28rem;margin:5px 0 8px;letter-spacing:-.03em}
+.calendar-promo p{font-size:.87rem;color:#4c677a;max-width:650px}
+.calendar-promo .button{flex:0 0 auto}
+.calendar-promo.compact{margin:15px 0;padding:17px 20px}
+.reminder-options{margin:15px 0;border:1px solid #d5e3eb;border-radius:12px;padding:12px 14px;background:#f7fbfd;min-width:0;display:flex;flex-wrap:wrap;gap:10px 17px}
+.reminder-options legend{font-size:.76rem;font-weight:750;color:#47677b;padding:0 5px}
+.reminder-options label{display:flex;align-items:center;gap:8px;font-size:.87rem;font-weight:650;color:#254158;cursor:pointer;min-height:30px}
+.reminder-options input{width:17px;height:17px;accent-color:#276c68}
+.reminder-options .small-note{flex-basis:100%;margin:0}
+.small-note{font-size:.79rem;color:#647e8e;line-height:1.6;margin-top:11px}
+.calendar-download>.field{max-width:420px}
+.subscribe-label{display:block;font-size:.78rem;font-weight:800;color:#506d80;margin:0 0 6px}
+.subscription-row{display:flex;gap:10px;align-items:stretch;margin-bottom:19px}
+.subscription-row input{flex:1;min-width:0;padding:11px 12px;border:1px solid #c4d7e3;border-radius:10px;background:#f5fafc;color:#20465f;font-size:.86rem}
+.platform-card{border:1px solid #d7e4ec;background:#fff;border-radius:14px;padding:17px;min-width:0;transition:box-shadow .2s,transform .2s}
+.platform-card:hover{box-shadow:0 9px 28px #1e415416;transform:translateY(-2px)}
+.calendar-platforms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.platform-top{display:flex;gap:10px;align-items:center}
+.platform-top h3{font-size:1.04rem}
+.platform-top small{font-size:.75rem;color:#638093}
+.platform-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:10px;font-size:1.2rem;font-weight:850;flex:0 0 auto}
+.google-mark{background:#eaf1fe;color:#3566b7}.outlook-mark{background:#e7f2fb;color:#2271b2}
+.platform-card ol{padding-left:19px;margin:13px 0;color:#4c6879;font-size:.85rem;line-height:1.6}.platform-card li{margin:7px 0}
+.dialog-inner h3{font-size:1.04rem;margin-bottom:5px}
+@media(max-width:680px){.calendar-promo{display:grid;gap:13px;padding:17px}.calendar-promo .button{justify-self:start;max-width:100%}.calendar-platforms{grid-template-columns:1fr}.subscription-row{display:grid;grid-template-columns:minmax(0,1fr)}.subscription-row .button{width:100%}.church-identity{display:grid;gap:2px;line-height:1.25}.church-identity span:not(:first-child)::before,.church-identity strong::before{content:none}.church-identity small{margin-left:0}.hero-actions{gap:7px}.hero-actions .button{font-size:.77rem}}
+@media print{.calendar-promo,.reminder-options,.subscription-row,.calendar-platforms{break-inside:avoid}.church-identity{display:block}.church-identity span,.church-identity strong{display:block}.church-identity span::before,.church-identity strong::before{content:none!important}}
+.brand-logos img{padding:0;background:#fff;object-fit:contain;width:44px;height:44px;border-radius:50%}
+.church-identity{align-items:center;gap:12px}
+.identity-logos{display:flex;align-items:center;gap:7px;flex:0 0 auto}
+.identity-logos img{width:43px;height:43px;border-radius:50%;object-fit:contain;background:#fff}
+.identity-text{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;flex:1;min-width:0}
+.identity-text small{margin-left:auto}
+@media(max-width:680px){.church-identity{display:flex;gap:11px;align-items:center}.identity-logos img{width:36px;height:36px}.identity-text{display:grid;gap:1px}.identity-text small{margin:3px 0 0}}
+
+/* Public worship and prayer reference templates */
+.outline-list{display:grid;gap:17px;margin-top:18px}
+.outline-card{border:1px solid #cbdde6;border-radius:15px;overflow:hidden;background:white}
+.outline-card>header{background:linear-gradient(120deg,#eaf4f8,#f9fbfc);padding:19px}
+.outline-card h3{font-size:1.18rem;margin:5px 0 10px}
+.outline-card header p{font-size:.85rem;color:#4f6b7c;margin:10px 0 15px;line-height:1.6}
+.outline-card details{padding:0 18px 16px}
+.outline-card summary{font-size:.87rem;font-weight:750;color:#2c5e7c;padding:14px 0;cursor:pointer}
+.outline-table{overflow:auto}
+.outline-table table{width:100%;border-collapse:collapse;text-align:left;font-size:.83rem;line-height:1.5}
+.outline-table th{padding:9px 10px;background:#edf3f6;color:#39596c;font-size:.72rem}
+.outline-table td{padding:11px 10px;vertical-align:top;border-bottom:1px solid #dce8ee;color:#4d6577}
+.outline-table td:first-child{width:28%;color:#21475e}
+.outline-table td:last-child{width:24%}
+.outline-table td strong{color:#233d53}
+.outline-table td p{margin:4px 0}
+.outline-table td small{display:block;color:#698496;margin-top:3px;font-size:.74rem}
+@media(max-width:580px){.outline-card>header{padding:14px}.outline-card details{padding:0 10px 10px}.outline-card .badge-row{gap:5px}.outline-card .button{font-size:.72rem}.outline-table th,.outline-table td{padding:8px 6px;font-size:.72rem}.outline-table td:first-child{width:28%}.outline-table td:last-child{width:25%}}
+@media print{body.printing-outline #view .view-enter> :not(.outline-section),body.printing-outline .outline-section> :not(.outline-list),body.printing-outline .outline-card:not(.outline-print-target){display:none!important}body.printing-outline .outline-section{border:0;margin:0;padding:0;break-inside:auto}body.printing-outline .outline-card{border:0;break-inside:auto}body.printing-outline .outline-card>header{padding:0;background:white}body.printing-outline .outline-card details{padding:0}body.printing-outline .outline-table{overflow:visible}body.printing-outline .outline-table tr{break-inside:avoid}.outline-table thead{display:table-header-group}.outline-card>header{break-inside:avoid}}

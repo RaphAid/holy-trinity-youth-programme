@@ -1,0 +1,2008 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ghana Methodist Church//Holy Trinity Society Youth Development 
+ Ministry 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Holy Trinity Society Youth Development Ministry 2027 (PROPOS
+ ED)
+X-WR-TIMEZONE:America/Toronto
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W01@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270103T194500Z
+DTEND:20270103T201500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Rooted in Christ
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Explain what it means to be rooted in Christ
+ \; choose a daily prayer or Scripture habit. Scripture: Colossians 2:6
+ –7. Programme: https://raphaid.github.io/holy-trinity-youth-programme/
+ #calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Rooted in Christ
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Rooted in Christ
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-E01@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270109T190000Z
+DTEND:20270109T210000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Youth listening & vision workshop
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Collect anonymous youth needs\, preferred fo
+ rmat\, availability and priorities\; establish baseline\; set consented 
+ mentoring options. Programme: https://raphaid.github.io/holy-trinity-you
+ th-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Youth listening & vision worksho
+ p
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Youth listening & vision worksho
+ p
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W02@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270110T194500Z
+DTEND:20270110T210000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] The Gospel: God's grace and our response
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Explain grace\, faith and discipleship witho
+ ut reducing faith to works. Scripture: Ephesians 2:8–10\; Romans 5:8. 
+ Programme: https://raphaid.github.io/holy-trinity-youth-programme/#calen
+ dar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: The Gospel: God's grace and our 
+ response
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: The Gospel: God's grace and our 
+ response
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-N01@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270116T200000Z
+DTEND:20270116T211500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Discover Jesus – Who is Jesus?
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Describe two things the Gospels reveal about
+  Jesus and name a question you want to explore. Scripture: John 1:1–14
+ \; Mark 8:27–30. Programme: https://raphaid.github.io/holy-trinity-you
+ th-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Discover Jesus – Who is Jesus?
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Discover Jesus – Who is Jesus?
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W03@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270117T194500Z
+DTEND:20270117T210000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] The Word of God and my daily life
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Start a realistic Bible reading plan and app
+ ly one passage to a decision. Scripture: Psalm 119:105\; 2 Timothy 3:16
+ –17. Programme: https://raphaid.github.io/holy-trinity-youth-programme
+ /#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: The Word of God and my daily lif
+ e
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: The Word of God and my daily lif
+ e
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-N02@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270123T200000Z
+DTEND:20270123T211500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Discover Jesus – The gospel: grace\, the cross and n
+ ew life
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Explain grace\, faith\, repentance and resur
+ rection hope in your own words. Scripture: John 3:16–17\; Romans 5:8\;
+  Ephesians 2:8–10\; 1 Corinthians 15:3–4. Programme: https://raphaid
+ .github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Discover Jesus – The gospel: g
+ race\, the cross and new life
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Discover Jesus – The gospel: g
+ race\, the cross and new life
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W04@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270124T194500Z
+DTEND:20270124T210000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Prayer\, worship and life with God
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Practise prayer and reflect on communal wors
+ hip. Scripture: Matthew 6:9–13\; Acts 2:42. Programme: https://raphaid
+ .github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Prayer\, worship and life with G
+ od
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Prayer\, worship and life with G
+ od
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-N03@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270130T200000Z
+DTEND:20270130T211500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Discover Jesus – Learning to hear God: Scripture and
+  prayer
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Use a basic observe–understand–apply rea
+ ding method and practise a short prayer. Scripture: Psalm 119:105\; Matt
+ hew 6:9–13\; 2 Timothy 3:16–17. Programme: https://raphaid.github.io
+ /holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Discover Jesus – Learning to h
+ ear God: Scripture and prayer
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Discover Jesus – Learning to h
+ ear God: Scripture and prayer
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W05@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270131T194500Z
+DTEND:20270131T210000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Knowing one another: belonging in Christ
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Identify an opt-in peer connection and oppor
+ tunities to participate. Scripture: 1 Corinthians 12:12–27. Programme:
+  https://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Knowing one another: belonging i
+ n Christ
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Knowing one another: belonging i
+ n Christ
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-N04@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270206T200000Z
+DTEND:20270206T211500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Discover Jesus – The Holy Spirit and a changed life
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Identify a fruit of the Spirit and one pract
+ ical step toward Christlike living. Scripture: John 14:16–17\; Galatia
+ ns 5:22–25\; Romans 12:1–2. Programme: https://raphaid.github.io/hol
+ y-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Discover Jesus – The Holy Spir
+ it and a changed life
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Discover Jesus – The Holy Spir
+ it and a changed life
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W06@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270207T194500Z
+DTEND:20270207T201500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Grace and the Methodist way
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Describe grace as God's initiative and respo
+ nse through faith\, love and holiness. Scripture: Titus 2:11–14\; Phil
+ ippians 2:12–13. Programme: https://raphaid.github.io/holy-trinity-you
+ th-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Grace and the Methodist way
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Grace and the Methodist way
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-E02@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270210T231500Z
+DTEND:20270210T234500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Ash Wednesday / beginning of Lent
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Join the church's observance as confirmed\; 
+ introduce sustainable Lent practices. Programme: https://raphaid.github.
+ io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Ash Wednesday / beginning of Len
+ t
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Ash Wednesday / beginning of Len
+ t
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-N05@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270213T200000Z
+DTEND:20270213T211500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Discover Jesus – Belonging to the church: the Method
+ ist way
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Understand the church community\, Methodist 
+ practices and appropriate pathways to baptism\, Communion\, confirmation
+  or membership under the minister. Scripture: Acts 2:42–47\; 1 Corinth
+ ians 12:12–27\; Hebrews 10:24–25. Programme: https://raphaid.github.
+ io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Discover Jesus – Belonging to 
+ the church: the Methodist way
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Discover Jesus – Belonging to 
+ the church: the Methodist way
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W07@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270214T194500Z
+DTEND:20270214T210000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Lent: repentance and renewal
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Choose a sustainable\, age-appropriate Lent 
+ practice. Scripture: Psalm 51:10–12\; Matthew 4:1–11. Programme: htt
+ ps://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Lent: repentance and renewal
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Lent: repentance and renewal
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-N06@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270220T200000Z
+DTEND:20270220T211500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Discover Jesus – Following Jesus for life: purpose\,
+  witness and next steps
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Set a voluntary next-step plan\, identify a 
+ support person/group and understand ongoing discipleship. Scripture: Mat
+ thew 28:18–20\; Ephesians 2:10\; 1 Peter 4:10\; Colossians 2:6–7. Pr
+ ogramme: https://raphaid.github.io/holy-trinity-youth-programme/#calenda
+ r
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Discover Jesus – Following Jes
+ us for life: purpose\, witness and next steps
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Discover Jesus – Following Jes
+ us for life: purpose\, witness and next steps
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W08@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270221T194500Z
+DTEND:20270221T210000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Means of grace: prayer\, Word and communion
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Recognize corporate worship\, Scripture\, pr
+ ayer and sacraments as invitations to grace. Scripture: Acts 2:42\; Luke
+  22:19–20. Programme: https://raphaid.github.io/holy-trinity-youth-pro
+ gramme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Means of grace: prayer\, Word an
+ d communion
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Means of grace: prayer\, Word an
+ d communion
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W09@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270228T194500Z
+DTEND:20270228T210000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Faithfulness in everyday habits
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Identify a habit that helps cultivate Christ
+ like character. Scripture: Galatians 5:16–25. Programme: https://rapha
+ id.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Faithfulness in everyday habits
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Faithfulness in everyday habits
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W10@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270307T194500Z
+DTEND:20270307T201500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Who is Jesus?
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Articulate why Jesus is central to Christian
+  faith. Scripture: John 1:1–14\; Mark 8:27–29. Programme: https://ra
+ phaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Who is Jesus?
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Who is Jesus?
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-P01@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270313T190000Z
+DTEND:20270313T210000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Personal growth\, self-leadership & goal setting
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Create a realistic personal growth plan with
+  study\, work\, faith and wellbeing goals. Scripture: Proverbs 16:3\; Co
+ lossians 3:23. Programme: https://raphaid.github.io/holy-trinity-youth-p
+ rogramme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Personal growth\, self-leadershi
+ p & goal setting
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Personal growth\, self-leadershi
+ p & goal setting
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W11@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270314T184500Z
+DTEND:20270314T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] The cross\, forgiveness and reconciliation
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Connect the cross to grace\, forgiveness and
+  peacemaking. Scripture: Romans 5:6–11\; 2 Corinthians 5:18–20. Prog
+ ramme: https://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: The cross\, forgiveness and reco
+ nciliation
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: The cross\, forgiveness and reco
+ nciliation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W12@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270321T184500Z
+DTEND:20270321T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Palm Sunday: Christ the servant King
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Explain servant kingship and identify one ac
+ t of humility. Scripture: Mark 11:1–11\; Philippians 2:5–11. Program
+ me: https://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Palm Sunday: Christ the servant 
+ King
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Palm Sunday: Christ the servant 
+ King
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-E03@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270326T213000Z
+DTEND:20270326T221500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Good Friday reflection
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Reflect on the cross\; participate in the ap
+ proved church service. Programme: https://raphaid.github.io/holy-trinity
+ -youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Good Friday reflection
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Good Friday reflection
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W13@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270328T184500Z
+DTEND:20270328T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Easter: hope that changes everything
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Explain resurrection hope and review Q1 lear
+ ning. Scripture: Luke 24:1–12\; 1 Corinthians 15:12–22. Programme: h
+ ttps://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Easter: hope that changes everyt
+ hing
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Easter: hope that changes everyt
+ hing
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W14@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270404T184500Z
+DTEND:20270404T191500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] How to read the Bible in context
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Use context\, genre and audience before appl
+ ication. Scripture: Luke 24:25–27\; Acts 17:11. Programme: https://rap
+ haid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: How to read the Bible in context
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: How to read the Bible in context
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W15@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270411T184500Z
+DTEND:20270411T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Scripture\, tradition\, reason and experience
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Recognize Scripture's primacy and the suppor
+ ting role of tradition\, reason and experience. Scripture: 2 Timothy 3:1
+ 6–17\; Acts 15:6–21. Programme: https://raphaid.github.io/holy-trini
+ ty-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Scripture\, tradition\, reason a
+ nd experience
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Scripture\, tradition\, reason a
+ nd experience
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-P02@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270417T180000Z
+DTEND:20270417T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Confidence\, communication & public speaking
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Communicate an idea clearly and confidently\
+ ; listen and offer constructive feedback. Scripture: Proverbs 15:1\; 1 T
+ imothy 4:12. Programme: https://raphaid.github.io/holy-trinity-youth-pro
+ gramme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Confidence\, communication & pub
+ lic speaking
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Confidence\, communication & pub
+ lic speaking
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W16@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270418T184500Z
+DTEND:20270418T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Faith and honest questions
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Practise a humble\, reasoned Christian respo
+ nse to doubt. Scripture: Mark 9:24\; 1 Peter 3:15–16. Programme: https
+ ://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Faith and honest questions
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Faith and honest questions
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W17@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270425T184500Z
+DTEND:20270425T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Living as a Christian in today's world
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Explore digital habits\, peer pressure and f
+ aithful online conduct. Scripture: Romans 12:1–2. Programme: https://r
+ aphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Living as a Christian in today's
+  world
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Living as a Christian in today's
+  world
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W18@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270502T184500Z
+DTEND:20270502T191500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Our Wesleyan heritage and identity
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Connect Wesleyan discipleship\, holiness and
+  faith in action to Ghanaian Methodist identity. Scripture: Acts 2:42–
+ 47\; James 2:14–17. Programme: https://raphaid.github.io/holy-trinity-
+ youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Our Wesleyan heritage and identi
+ ty
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Our Wesleyan heritage and identi
+ ty
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W19@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270509T184500Z
+DTEND:20270509T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] One body\, many gifts
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Identify strengths that can serve others wit
+ hout ranking spiritual gifts. Scripture: 1 Corinthians 12:4–11. Progra
+ mme: https://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: One body\, many gifts
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: One body\, many gifts
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W20@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270516T184500Z
+DTEND:20270516T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Pentecost: empowered by the Holy Spirit
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Describe the Spirit's work in witness and Ch
+ ristian character. Scripture: Acts 2:1–21\; Galatians 5:22–23. Progr
+ amme: https://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Pentecost: empowered by the Holy
+  Spirit
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Pentecost: empowered by the Holy
+  Spirit
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-E04@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270522T180000Z
+DTEND:20270522T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Methodist heritage & youth leadership workshop
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Practice class-meeting accountability and di
+ scuss Wesleyan grace and service\; mentor invitations. Programme: https:
+ //raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Methodist heritage & youth leade
+ rship workshop
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Methodist heritage & youth leade
+ rship workshop
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W21@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270523T184500Z
+DTEND:20270523T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Christian community and class meetings
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Practise prayer\, encouragement and mutual a
+ ccountability safely. Scripture: Hebrews 10:24–25\; James 5:16. Progra
+ mme: https://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Christian community and class me
+ etings
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Christian community and class me
+ etings
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W22@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270530T184500Z
+DTEND:20270530T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Every member a servant
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Choose one voluntary ministry opportunity an
+ d next step. Scripture: 1 Peter 4:10–11\; Mark 10:45. Programme: https
+ ://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Every member a servant
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Every member a servant
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W23@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270606T184500Z
+DTEND:20270606T191500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Discovering my purpose
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Identify strengths and explain vocation as s
+ erving God and neighbour. Scripture: Ephesians 2:10. Programme: https://
+ raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Discovering my purpose
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Discovering my purpose
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W24@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270613T184500Z
+DTEND:20270613T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Faith\, education and career decisions
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Explore how faith informs choices and profes
+ sional service. Scripture: Proverbs 3:5–6\; Colossians 3:23–24. Prog
+ ramme: https://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Faith\, education and career dec
+ isions
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Faith\, education and career dec
+ isions
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-E05@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270619T180000Z
+DTEND:20270619T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Faith\, career & purpose networking forum
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Explore education/career pathways\, workplac
+ e faith and potential mentoring support. Scripture: Proverbs 3:5–6\; E
+ phesians 2:10. Programme: https://raphaid.github.io/holy-trinity-youth-p
+ rogramme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Faith\, career & purpose network
+ ing forum
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Faith\, career & purpose network
+ ing forum
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W25@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270620T184500Z
+DTEND:20270620T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Work\, money and generosity
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Develop a practical\, ethical approach to mo
+ ney and work. Scripture: Matthew 6:19–24\; 2 Corinthians 9:6–8. Prog
+ ramme: https://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Work\, money and generosity
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Work\, money and generosity
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W26@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270627T184500Z
+DTEND:20270627T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Mentorship and purposeful next steps
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Set learning and vocation goals with an opt-
+ in mentor or peer. Scripture: Proverbs 27:17\; 2 Timothy 2:2. Programme:
+  https://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Mentorship and purposeful next s
+ teps
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Mentorship and purposeful next s
+ teps
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W27@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270704T184500Z
+DTEND:20270704T191500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Friends who build us up
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Identify qualities of healthy\, supportive f
+ riendships. Scripture: Proverbs 17:17\; Hebrews 10:24–25. Programme: h
+ ttps://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Friends who build us up
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Friends who build us up
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-P03@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270710T180000Z
+DTEND:20270710T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Wellbeing\, resilience & time management
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Recognize stress\, build healthy routines\, 
+ identify trusted support and plan realistic priorities. Scripture: Matth
+ ew 11:28–30\; Galatians 6:2. Programme: https://raphaid.github.io/holy
+ -trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Wellbeing\, resilience & time ma
+ nagement
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Wellbeing\, resilience & time ma
+ nagement
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W28@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270711T184500Z
+DTEND:20270711T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Relationships\, respect and boundaries
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Recognize respect\, consent\, healthy bounda
+ ries and trusted support. Scripture: 1 Corinthians 13:4–7\; Romans 12:
+ 10. Programme: https://raphaid.github.io/holy-trinity-youth-programme/#c
+ alendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Relationships\, respect and boun
+ daries
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Relationships\, respect and boun
+ daries
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-E06@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270717T150000Z
+DTEND:20270717T190000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Summer fellowship & retreat day
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Accessible team-building\, prayer circles\, 
+ shared meal and new-member welcome. Programme: https://raphaid.github.io
+ /holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Summer fellowship & retreat day
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Summer fellowship & retreat day
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W29@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270718T184500Z
+DTEND:20270718T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Faith and emotional wellbeing
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Identify trustworthy routes to care\; prayer
+  and professional support can coexist. Scripture: Psalm 42\; Galatians 6
+ :2. Programme: https://raphaid.github.io/holy-trinity-youth-programme/#c
+ alendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Faith and emotional wellbeing
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Faith and emotional wellbeing
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W30@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270725T184500Z
+DTEND:20270725T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] A church home for every young person
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Strengthen inclusion across ages\, cultures 
+ and language needs. Scripture: Ephesians 2:19–22. Programme: https://r
+ aphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: A church home for every young pe
+ rson
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: A church home for every young pe
+ rson
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W31@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270801T184500Z
+DTEND:20270801T191500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Faith that makes a difference
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Name one practical positive action for the c
+ oming week\; share voluntarily. Scripture: Matthew 5:13–16. Programme:
+  https://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Faith that makes a difference
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Faith that makes a difference
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W32@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270808T184500Z
+DTEND:20270808T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Love your neighbour
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Identify real community needs and practical 
+ ways to respond. Scripture: Luke 10:25–37. Programme: https://raphaid.
+ github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Love your neighbour
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Love your neighbour
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-P04@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270814T180000Z
+DTEND:20270814T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Money management\, financial literacy & stewardship
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Understand budgeting\, saving\, scams\, cred
+ it basics and generosity through practical examples. Scripture: Luke 14:
+ 28\; 2 Corinthians 9:6–8. Programme: https://raphaid.github.io/holy-tr
+ inity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Money management\, financial lit
+ eracy & stewardship
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Money management\, financial lit
+ eracy & stewardship
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W33@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270815T184500Z
+DTEND:20270815T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Compassion\, justice and mercy
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Connect mercy and justice to responsible ser
+ vice rather than performative giving. Scripture: Micah 6:8\; Matthew 25:
+ 35–40. Programme: https://raphaid.github.io/holy-trinity-youth-program
+ me/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Compassion\, justice and mercy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Compassion\, justice and mercy
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-E07@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270821T170000Z
+DTEND:20270821T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Community love-in-action project
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Approved partner-led service or food/essenti
+ als collection\; reflect and report aggregate impact. Programme: https:/
+ /raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Community love-in-action project
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Community love-in-action project
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W34@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270822T184500Z
+DTEND:20270822T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Serving Montréal together
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Participate safely or offer alternatives\; r
+ ecord aggregate impact. Scripture: James 2:14–17. Programme: https://r
+ aphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Serving Montréal together
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Serving Montréal together
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W35@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270829T184500Z
+DTEND:20270829T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Sharing faith with humility
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Practise a respectful\, non-coercive story o
+ f faith. Scripture: 1 Peter 3:15–16\; Matthew 28:18–20. Programme: h
+ ttps://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Sharing faith with humility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Sharing faith with humility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W36@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270905T184500Z
+DTEND:20270905T191500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] The triune God: Father\, Son and Holy Spirit
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Articulate Christian belief in one God\, Fat
+ her\, Son and Holy Spirit. Scripture: Matthew 28:19\; 2 Corinthians 13:1
+ 3. Programme: https://raphaid.github.io/holy-trinity-youth-programme/#ca
+ lendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: The triune God: Father\, Son and
+  Holy Spirit
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: The triune God: Father\, Son and
+  Holy Spirit
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-P05@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270911T180000Z
+DTEND:20270911T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Career readiness bootcamp
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Practise CV preparation\, job/internship sea
+ rches\, LinkedIn presentation\, interviews and professional networking. 
+ Scripture: Colossians 3:23\; Proverbs 22:29. Programme: https://raphaid.
+ github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Career readiness bootcamp
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Career readiness bootcamp
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W37@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270912T184500Z
+DTEND:20270912T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Salvation\, holiness and Christian freedom
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Distinguish grace from merit and discuss hol
+ y living as response. Scripture: Romans 6:1–14\; Ephesians 2:8–10. P
+ rogramme: https://raphaid.github.io/holy-trinity-youth-programme/#calend
+ ar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Salvation\, holiness and Christi
+ an freedom
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Salvation\, holiness and Christi
+ an freedom
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-E08@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270918T180000Z
+DTEND:20270918T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Faith & questions forum
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Anonymous question box\; facilitated discuss
+ ion on faith\, doubt and contemporary issues. Programme: https://raphaid
+ .github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Faith & questions forum
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Faith & questions forum
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W38@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270919T184500Z
+DTEND:20270919T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Faith\, science and difficult questions
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Engage respectfully with science\, uncertain
+ ty and reasons for faith. Scripture: Psalm 19:1–4\; 1 Peter 3:15. Prog
+ ramme: https://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Faith\, science and difficult qu
+ estions
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Faith\, science and difficult qu
+ estions
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W39@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270926T184500Z
+DTEND:20270926T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Suffering\, hope and Christian care
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Practise compassionate listening without eas
+ y answers\; identify support. Scripture: Romans 8:18–39\; Job 2:11–1
+ 3. Programme: https://raphaid.github.io/holy-trinity-youth-programme/#ca
+ lendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Suffering\, hope and Christian c
+ are
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Suffering\, hope and Christian c
+ are
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W40@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20271003T184500Z
+DTEND:20271003T191500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Servant leadership
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Distinguish influence from status and identi
+ fy a leadership practice. Scripture: Mark 10:42–45. Programme: https:/
+ /raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Servant leadership
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Servant leadership
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W41@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20271010T184500Z
+DTEND:20271010T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Communicating and resolving conflict
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Practise respectful disagreement and know wh
+ en to escalate concerns. Scripture: Matthew 18:15–17\; Ephesians 4:29
+ –32. Programme: https://raphaid.github.io/holy-trinity-youth-programme
+ /#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Communicating and resolving conf
+ lict
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Communicating and resolving conf
+ lict
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W42@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20271017T184500Z
+DTEND:20271017T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Faith and integrity in public life
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Apply truthfulness\, fairness and love to pu
+ blic/workplace choices. Scripture: Micah 6:8\; Romans 12:17–21. Progra
+ mme: https://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Faith and integrity in public li
+ fe
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Faith and integrity in public li
+ fe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-E09@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20271023T180000Z
+DTEND:20271023T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Youth leaders' practical training
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Lead a small team\, plan a ministry project\
+ , communicate roles and handle conflict under pastoral oversight. Script
+ ure: Mark 10:42–45\; 1 Timothy 4:12. Programme: https://raphaid.github
+ .io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Youth leaders' practical trainin
+ g
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Youth leaders' practical trainin
+ g
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W43@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20271024T184500Z
+DTEND:20271024T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Leading worship and small groups
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Practise a reading\, prayer\, discussion pro
+ mpt or music role with oversight. Scripture: 1 Corinthians 14:26\,40\; 1
+  Timothy 4:12. Programme: https://raphaid.github.io/holy-trinity-youth-p
+ rogramme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Leading worship and small groups
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Leading worship and small groups
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W44@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20271031T184500Z
+DTEND:20271031T200000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Youth-led service and witness
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Use talents in service\; reflect on leadersh
+ ip and plan next responsibilities. Scripture: Matthew 5:13–16\; 1 Pete
+ r 4:10. Programme: https://raphaid.github.io/holy-trinity-youth-programm
+ e/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Youth-led service and witness
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Youth-led service and witness
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W45@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20271107T194500Z
+DTEND:20271107T201500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Rooted and growing in Christ
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Review the year’s spiritual practices and 
+ renew commitment. Scripture: Colossians 2:6–7. Programme: https://raph
+ aid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Rooted and growing in Christ
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Rooted and growing in Christ
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W46@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20271114T194500Z
+DTEND:20271114T210000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] The Word of God and my daily life
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Apply Scripture to real decisions and identi
+ fy next steps. Scripture: Psalm 119:105\; 2 Timothy 3:16–17. Programme
+ : https://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: The Word of God and my daily lif
+ e
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: The Word of God and my daily lif
+ e
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-P06@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20271120T190000Z
+DTEND:20271120T210000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Entrepreneurship\, digital skills & responsible AI
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Explore practical digital productivity\, ide
+ a validation\, responsible AI use and ethical entrepreneurship. Scriptur
+ e: Proverbs 11:1\; 16:3. Programme: https://raphaid.github.io/holy-trini
+ ty-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Entrepreneurship\, digital skill
+ s & responsible AI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Entrepreneurship\, digital skill
+ s & responsible AI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W47@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20271121T194500Z
+DTEND:20271121T210000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Living faithfully and discovering my purpose
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Connect Christian identity\, social media ha
+ bits and vocation\; follow up mentor goals. Scripture: Romans 12:1–2\;
+  Ephesians 2:10. Programme: https://raphaid.github.io/holy-trinity-youth
+ -programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Living faithfully and discoverin
+ g my purpose
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Living faithfully and discoverin
+ g my purpose
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W48@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20271128T194500Z
+DTEND:20271128T210000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Advent I: hope and preparation
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Prepare for Advent through hope\, repentance
+  and practical love. Scripture: Isaiah 40:3–5\; Luke 3:4–6. Programm
+ e: https://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Advent I: hope and preparation
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Advent I: hope and preparation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W49@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20271205T194500Z
+DTEND:20271205T201500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Prepare the way for Christ
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Prepare hearts for Christ through prayer\, r
+ epentance and renewal. Scripture: Isaiah 40:3–5\; Luke 3:4–6. Progra
+ mme: https://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Prepare the way for Christ
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Prepare the way for Christ
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W50@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20271212T194500Z
+DTEND:20271212T210000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Jesus: the greatest gift
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Explain the gift of Christ and respond with 
+ gratitude. Scripture: John 3:16\; Luke 2:10–11. Programme: https://rap
+ haid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Jesus: the greatest gift
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Jesus: the greatest gift
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-E10@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20271218T220000Z
+DTEND:20271219T023000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Carols Day – O Come\, Let Us Adore Him
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Adapt the original 2026 programme: hymns\, s
+ criptures\, nativity\, music\, exhortation\, thanksgiving\, refreshments
+  and fellowship\; confirm venue\, band\, minister and time. Programme: h
+ ttps://raphaid.github.io/holy-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Carols Day – O Come\, Let Us A
+ dore Him
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Carols Day – O Come\, Let Us A
+ dore Him
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W51@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20271219T194500Z
+DTEND:20271219T210000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Sharing the love of Christ
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Plan approved visits/cards/food or essential
+ -items collection\; choose accessible options. Scripture: 1 John 4:9–1
+ 1. Programme: https://raphaid.github.io/holy-trinity-youth-programme/#ca
+ lendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Sharing the love of Christ
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Sharing the love of Christ
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-E11@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20271225T150000Z
+DTEND:20271225T170000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Christmas Day worship
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Participate in the approved congregation ser
+ vice\; celebrate the incarnation. Programme: https://raphaid.github.io/h
+ oly-trinity-youth-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Christmas Day worship
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Christmas Day worship
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-trinity-youth-2027-W52@programme.local
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20271226T194500Z
+DTEND:20271226T210000Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:[PROPOSED] Looking back\, moving forward
+DESCRIPTION:Ghana Methodist Church · North American Diocese · Youth Dev
+ elopment Ministry · Holy Trinity Society (Montréal). Planning draft\; 
+ subject to church approval. Reflect on what was learned\, growth\, chall
+ enges and service\; set 2028 goals and close in prayer. Scripture: Phili
+ ppians 3:13–14. Programme: https://raphaid.github.io/holy-trinity-yout
+ h-programme/#calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Proposed programme reminder: Looking back\, moving forward
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Proposed programme reminder: Looking back\, moving forward
+END:VALARM
+END:VEVENT
+END:VCALENDAR
