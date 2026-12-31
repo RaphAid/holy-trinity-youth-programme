@@ -363,7 +363,7 @@
 .booklet-document .bulletin-table.compact-programme{font-size:10px;line-height:1.25;table-layout:fixed;margin:0 0 8px}
 .booklet-document .bulletin-table.compact-programme th:first-child{width:28%}
 .booklet-document .bulletin-table.compact-programme th:last-child{width:27%}
-.booklet-document .bulletin-table.compact-programme td,.booklet-document .bulletin-table.compact-programme th{padding:5px 4px;vertical-align:middle}
+.booklet-document .bulletin-table.compact-programme td,.booklet-document .bulletin-table.compact-programme th{padding:3px 4px;vertical-align:middle}
 .booklet-document .bulletin-table.compact-programme td{overflow-wrap:normal;word-break:normal}
 .booklet-document .bulletin-table.compact-programme td:first-child{font-size:.89em;color:#244561}
 .booklet-document .bulletin-table.compact-programme td:nth-child(2){overflow-wrap:anywhere}
@@ -377,7 +377,7 @@
  .booklet-document .booklet-side{aspect-ratio:auto;height:calc(var(--paper-height) - 27mm)}
  .booklet-document .compact-time-note{font-size:6.6pt;margin:0 0 1.3mm}
  .booklet-document .bulletin-table.compact-programme{font-size:9pt;line-height:1.18;margin-bottom:2mm}
- .booklet-document .bulletin-table.compact-programme td,.booklet-document .bulletin-table.compact-programme th{padding:1.45mm 1mm}
+ .booklet-document .bulletin-table.compact-programme td,.booklet-document .bulletin-table.compact-programme th{padding:.95mm 1mm}
  .booklet-document .bulletin-table.compact-programme td:first-child{font-size:8pt}
  .booklet-document .bulletin-table.compact-programme td:last-child{font-size:8.4pt}
  .booklet-document.paper-a5-landscape .bulletin-table.compact-programme,.booklet-document.paper-halfletter-landscape .bulletin-table.compact-programme{font-size:7.6pt}
