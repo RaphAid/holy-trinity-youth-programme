@@ -400,3 +400,13 @@
  .booklet-document .bulletin-qr-pair .bulletin-qr>img{width:25mm;height:25mm}
  .booklet-document.paper-a5-landscape .bulletin-qr-pair .bulletin-qr>img,.booklet-document.paper-halfletter-landscape .bulletin-qr-pair .bulletin-qr>img{width:20mm;height:20mm}
 }
+
+.booklet-document .bulletin-page:has(.bulletin-qr-pair)>p{margin:4px 0;line-height:1.25}
+.booklet-document .bulletin-page:has(.bulletin-qr-pair) .bulletin-join li{padding:0;line-height:1.25}
+.booklet-document .bulletin-qr-pair .bulletin-qr>div{line-height:1.25}
+.booklet-document .bulletin-qr-pair .bulletin-qr{padding:4px;gap:2px}
+@media print{
+ .booklet-document .bulletin-page:has(.bulletin-qr-pair)>p{margin:1mm 0;line-height:1.2}
+ .booklet-document .bulletin-page:has(.bulletin-qr-pair) .bulletin-join li{padding:0;line-height:1.2}
+ .booklet-document .bulletin-qr-pair .bulletin-qr{padding:1mm;gap:.5mm}
+}
