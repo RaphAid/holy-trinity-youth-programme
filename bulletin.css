@@ -152,3 +152,200 @@
 
 /* Public dashboard integration */
 .studio-hero{background-image:linear-gradient(95deg,#102840f7,#24455ad6 65%,#10284066),url('./youth-worship.webp');background-size:cover;background-position:center;min-height:240px}.studio-hero h2{color:#fff}.studio-hero .actions,.studio-workspace .actions,.studio-editions .actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.studio-hero .actions{margin-top:18px}.studio-hero .button{font-size:.8rem}.studio-hero .button.dark{color:#19344e;background:#efdaaa;box-shadow:0 3px 0 #b59761}.studio-editions .sectionTitle,.studio-editor .sectionTitle,.studio-preview-wrap .sectionTitle{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}.studio-editions .sub,.studio-editor .sub{color:var(--muted);font-size:.85rem}.smalllabel{font-size:.73rem;letter-spacing:.1em;text-transform:uppercase;font-weight:750;color:#6a7c88}.studio-edition .button,.studio-row-top .button{font-size:.75rem;min-height:35px;padding:7px 9px}.studio-edition .button.danger,.studio-row-top .button.danger{background:#fff7f4;border:1px solid #e5c4bc;color:#934635}.studio-choices input{width:18px;height:18px}.studio-import{margin:10px 0}.studio-import .studio-field{width:min(100%,340px)}.studio-privacy{margin-top:20px}.studio-privacy strong{color:#19344e}.mini{font-size:.77rem;color:#526b7e;margin:8px 0}.error{font-size:.86rem;line-height:1.5;color:#a43137}.bulletin-registration{border:1px solid #d8c49a;background:#fffaf0;border-radius:7px;padding:10px;margin:12px 0 18px}.bulletin-registration a{overflow-wrap:anywhere}.studio-savebar .button{font-size:.8rem;padding:10px 12px}.bulletin-page h1,.bulletin-page h2,.bulletin-page h3,.bulletin-page p{margin-block:revert}.bulletin-page .cover-inner h1{margin:12px 0 5px}.bulletin-page .cover-inner h2{margin:10px 0 5px}.bulletin-page .bulletin-foot{margin-top:auto}.standalone-bulletin{margin:0;color:#16334d;background:#e8edf0;font-family:Arial,sans-serif}.standalone-bulletin *{box-sizing:border-box}.standalone-bulletin .studio-print-note{padding:10px;margin-top:10px}.standalone-bulletin img{max-width:100%}.standalone-bulletin .bulletin-page h1,.standalone-bulletin .bulletin-page h2{line-height:1.12}@media(max-width:580px){.studio-workspace{display:block}.studio-preview-wrap{margin-top:16px}.studio-hero .actions{gap:6px}.studio-hero .button{font-size:.75rem}.studio-edition .actions{gap:6px}}@media print{.bulletin-registration{break-inside:avoid}.bulletin-page .bulletin-foot{margin-top:5mm}.bulletin-page.cover-page{min-height:calc(var(--paper-height) - 28mm)}.bulletin-document[class$="-landscape"] .cover-page{min-height:calc(var(--paper-height) - 29mm)}}
+
+/* Sunday Worship Service · editorial printable cover, original church emblems. */
+.bulletin-page.cover-page{
+  position:relative;isolation:isolate;border:1px solid #d6c5a2;border-top:7px solid #173b5c;border-bottom:7px solid #173b5c;
+  padding:clamp(18px,3vw,37px);background:
+    radial-gradient(ellipse at 50% 4%,#fff 0,#fffcf1 48%,#f2e5c8 100%);
+  color:#163752;box-shadow:0 8px 28px #17375121;gap:4px;
+}
+.cover-page::before{
+  content:"";position:absolute;inset:8px;border:1px solid #cfad6b85;pointer-events:none;z-index:-1;
+  background:repeating-linear-gradient(135deg,transparent 0 58px,#c8a5630a 59px,transparent 60px);
+}
+.cover-page .bulletin-logos{
+  display:flex;justify-content:center;align-items:center;gap:clamp(12px,2vw,25px);padding:0;margin:5px 0 8px;
+  border:0;background:none;box-shadow:none;
+}
+.cover-page .bulletin-logos img{
+  display:block;height:clamp(63px,7.4vw,99px);width:auto;max-width:44%;object-fit:contain;border-radius:50%;
+  background:transparent;border:0;padding:0;box-shadow:none;
+}
+.cover-page .bulletin-brand{font-family:Arial,sans-serif;font-size:1.03em;gap:3px;line-height:1.25;letter-spacing:.035em}
+.cover-page .bulletin-brand strong:first-child{font-size:1.22em;color:#173b5c;font-weight:800}
+.cover-page .bulletin-brand strong:nth-of-type(2){font-family:Georgia,serif;font-size:1.25em;color:#8c6c30;font-weight:600}
+.cover-page .bulletin-brand span:last-child{font-size:.8em;text-transform:uppercase;letter-spacing:.23em;color:#5b6e7c}
+.cover-page .cover-divider{width:86px;height:2px;background:#b79250;margin:14px 0 4px;position:relative}
+.cover-page .cover-divider::after{content:"";position:absolute;left:50%;top:50%;width:6px;height:6px;background:#b79250;transform:translate(-50%,-50%) rotate(45deg)}
+.cover-page .cover-inner{width:100%;flex:1;justify-content:center;padding:9px 0 11px;min-height:0}
+.cover-page .cover-kicker{display:block;color:#987131;font-weight:750;font-size:.77em;letter-spacing:.19em;text-transform:uppercase}
+.cover-page .cover-inner h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.2rem,4.7vw,3.9rem);line-height:.99;font-weight:500;letter-spacing:-.06em;color:#123b5d;max-width:12em;margin:12px auto 9px;text-wrap:balance}
+.cover-page .cover-inner h2{font-weight:500;color:#9a7136;font-size:1.47em;line-height:1.2;margin:5px auto 3px}
+.cover-page .cover-scripture{font-size:1.04em;color:#39566f;font-weight:650;margin:4px 0}
+.cover-page .cover-date{display:inline-block;min-width:160px;border:0;border-top:1px solid #bd9b58;border-bottom:1px solid #bd9b58;background:none;margin:10px auto 5px;padding:8px 14px;color:#153957;font-weight:750;letter-spacing:.025em}
+.cover-page .cover-date span{font-size:.81em;color:#536c7a;font-weight:500;margin-top:3px}
+.cover-page .cover-inner p{margin:4px auto;color:#23425b}
+.cover-art{
+  position:relative;overflow:hidden;flex:0 0 auto;width:100%;height:clamp(108px,18vw,205px);margin:8px 0 3px;
+  border:1px solid #a9864d;border-radius:58% 58% 3px 3px/15% 15% 3px 3px;background:#153954;
+}
+.cover-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 46%;filter:none}
+.cover-art-edge{position:absolute;inset:0;background:linear-gradient(0deg,#0e263d9c,transparent 30%);pointer-events:none}
+.cover-art-caption{position:absolute;bottom:8px;left:10px;right:10px;font-size:.74em;letter-spacing:.19em;text-transform:uppercase;color:white;font-weight:750;text-shadow:0 1px 3px #000,0 2px 6px #000}
+.cover-page .cover-bottom{font-size:.69em;color:#526a7b;letter-spacing:.11em;margin:9px 0 2px;text-transform:uppercase;line-height:1.35}
+.cover-page.cover-dense .cover-inner h1{font-size:clamp(1.65rem,3.5vw,2.8rem)}
+.cover-page.cover-dense .cover-inner{padding:5px 0}
+.cover-page.cover-dense .cover-art{height:clamp(78px,11vw,130px)}
+.bulletin-document[class$="-landscape"] .cover-page{grid-template-columns:minmax(0,.86fr) minmax(0,1.45fr);grid-template-rows:auto auto minmax(0,1fr) auto;gap:2px 18px}
+.bulletin-document[class$="-landscape"] .cover-page .bulletin-logos{grid-column:1;grid-row:1;margin:6px auto 4px}
+.bulletin-document[class$="-landscape"] .cover-page .bulletin-logos img{height:clamp(42px,5.4vw,78px)}
+.bulletin-document[class$="-landscape"] .cover-page .bulletin-brand{grid-column:1;grid-row:2;align-self:start}
+.bulletin-document[class$="-landscape"] .cover-page .cover-inner{grid-column:2;grid-row:1/4;padding:8px 12px;border-left:1px solid #d9bf86}
+.bulletin-document[class$="-landscape"] .cover-page .cover-inner h1{font-size:clamp(1.6rem,3.8vw,3.3rem)}
+.bulletin-document[class$="-landscape"] .cover-page .cover-art{grid-column:1;grid-row:3;height:clamp(78px,13vw,130px);align-self:end;margin:8px 0 2px}
+.bulletin-document[class$="-landscape"] .cover-page .cover-bottom{grid-row:4;grid-column:1/-1;margin:5px 0 0}
+@media screen and (max-width:580px){
+  .bulletin-page.cover-page{padding:17px}
+  .cover-page .bulletin-logos img{height:68px}
+  .cover-page .cover-inner h1{font-size:2.25rem}
+  .cover-art{height:126px}
+  .bulletin-document[class$="-landscape"] .cover-page{gap:4px 9px}
+  .bulletin-document[class$="-landscape"] .cover-page .bulletin-logos img{height:44px}
+  .bulletin-document[class$="-landscape"] .cover-page .cover-inner h1{font-size:1.4rem}
+  .bulletin-document[class$="-landscape"] .cover-page .cover-inner{padding:5px}
+  .bulletin-document[class$="-landscape"] .cover-page .cover-art{height:82px}
+}
+@media print{
+  .bulletin-page.cover-page{background-color:#fffdf4;border:1pt solid #c5a267;border-top:3pt solid #173b5c;border-bottom:3pt solid #173b5c;padding:6mm 5mm;min-height:calc(var(--paper-height) - 28mm);box-shadow:none;gap:1mm;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .cover-page::before{inset:3mm;border:.6pt solid #c5a267;background:none}
+  .cover-page .bulletin-logos{gap:7mm;margin:1mm 0 2mm}
+  .cover-page .bulletin-logos img{height:26mm;width:auto;max-width:44%}
+  .cover-page .bulletin-brand{font-size:10pt;gap:1mm}
+  .cover-page .cover-divider{margin:4mm 0 1mm}
+  .cover-page .cover-inner{padding:2mm 0 3mm}
+  .cover-page .cover-inner h1{font-size:37pt;margin:3mm 0 2mm;line-height:1}
+  .cover-page .cover-inner h2{font-size:17pt;margin:1mm 0}
+  .cover-page .cover-date{margin:2mm 0;padding:2mm 4mm;min-width:36mm}
+  .cover-page .cover-inner p{margin:1mm 0}
+  .cover-page .cover-art{height:52mm;margin:2mm 0 1mm}
+  .cover-page .cover-art-caption{font-size:7pt;bottom:2mm}
+  .cover-page .cover-bottom{margin:2mm 0 1mm;font-size:7pt}
+  .paper-a5-portrait .bulletin-page.cover-page,.paper-halfletter-portrait .bulletin-page.cover-page{padding:4mm;gap:1mm}
+  .paper-a5-portrait .cover-page .bulletin-logos img,.paper-halfletter-portrait .cover-page .bulletin-logos img{height:21mm}
+  .paper-a5-portrait .cover-page .bulletin-brand,.paper-halfletter-portrait .cover-page .bulletin-brand{font-size:8pt;gap:.5mm}
+  .paper-a5-portrait .cover-page .cover-inner h1,.paper-halfletter-portrait .cover-page .cover-inner h1{font-size:28pt}
+  .paper-a5-portrait .cover-page .cover-inner h2,.paper-halfletter-portrait .cover-page .cover-inner h2{font-size:13pt}
+  .paper-a5-portrait .cover-page .cover-art,.paper-halfletter-portrait .cover-page .cover-art{height:33mm}
+  .paper-a5-portrait .cover-page .cover-divider,.paper-halfletter-portrait .cover-page .cover-divider{margin:2mm 0 1mm}
+  .cover-page.cover-dense .cover-inner h1{font-size:26pt}
+  .cover-page.cover-dense .cover-art{height:30mm}
+  .cover-page.cover-dense .bulletin-brand{font-size:8pt}
+  .cover-page.cover-dense .cover-inner{font-size:8.7pt;padding:1mm 0}
+  .paper-a5-portrait .cover-page.cover-dense .cover-art,.paper-halfletter-portrait .cover-page.cover-dense .cover-art{height:20mm}
+  .bulletin-document[class$="-landscape"] .bulletin-page.cover-page{grid-template-columns:36% 1fr;min-height:calc(var(--paper-height) - 29mm);padding:4mm 5mm;gap:1mm 5mm}
+  .bulletin-document[class$="-landscape"] .cover-page .bulletin-logos img{height:21mm}
+  .bulletin-document[class$="-landscape"] .cover-page .cover-inner h1{font-size:31pt;margin:2mm 0}
+  .bulletin-document[class$="-landscape"] .cover-page .cover-inner h2{font-size:15pt}
+  .bulletin-document[class$="-landscape"] .cover-page .cover-art{height:32mm;margin:1mm 0}
+  .paper-a5-landscape .cover-page .bulletin-logos img,.paper-halfletter-landscape .cover-page .bulletin-logos img{height:17mm}
+  .paper-a5-landscape .cover-page .bulletin-brand,.paper-halfletter-landscape .cover-page .bulletin-brand{font-size:7.3pt}
+  .paper-a5-landscape .cover-page .cover-inner h1,.paper-halfletter-landscape .cover-page .cover-inner h1{font-size:24pt!important}
+  .paper-a5-landscape .cover-page .cover-inner h2,.paper-halfletter-landscape .cover-page .cover-inner h2{font-size:11pt}
+  .paper-a5-landscape .cover-page .cover-art,.paper-halfletter-landscape .cover-page .cover-art{height:22mm}
+  .bulletin-document[class$="-landscape"] .cover-page.cover-dense .cover-inner h1{font-size:21pt!important}
+  .bulletin-document[class$="-landscape"] .cover-page.cover-dense .cover-inner{font-size:8pt}
+}
+
+/* Physical sheet controls and duplex booklet imposition (two logical panels per side). */
+.studio-print-settings{border:1px solid #c9b482;border-radius:12px;background:#fff9eb;padding:14px;margin:8px 0 16px;box-shadow:0 4px 16px #172a3c0c}
+.studio-print-settings h3{font-size:1.06rem;color:#173955;margin:0 0 10px}
+.studio-print-settings .studio-field:first-child{grid-column:1/-1}
+.studio-print-settings .mini{margin:10px 0 0;color:#695738}
+#studioPreview{max-width:100%;overflow-x:auto}
+.booklet-document{display:grid;gap:20px}
+.booklet-side-wrap{min-width:620px;max-width:var(--paper-width);width:100%;margin:0 auto}
+.booklet-side-label{font-size:.76rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:#4d6578;margin:6px 0 8px}
+.booklet-side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));aspect-ratio:var(--paper-ratio);width:100%;background:white;border:1px solid #c6d2d9;box-shadow:0 8px 22px #173b5920;align-items:stretch}
+.booklet-panel{display:flex;min-width:0;min-height:0;overflow-wrap:anywhere}
+.booklet-panel:first-child{border-right:1px dashed #a5b6c0}
+.booklet-document .bulletin-page{width:100%;min-height:0;aspect-ratio:auto;margin:0;border:0;border-top:4px solid #294766;border-radius:0;box-shadow:none;font-size:10px;padding:12px 13px;gap:0}
+.booklet-document .bulletin-page h2{font-size:1.5em;margin:9px 0}
+.booklet-document .bulletin-page h3{font-size:1em;margin:7px 0 4px}
+.booklet-document .bulletin-page-head{font-size:.66em;gap:5px;padding:4px 0 6px}
+.booklet-document .bulletin-meta{padding:5px;margin-bottom:5px;gap:4px;font-size:.85em}
+.booklet-document .bulletin-table{font-size:.87em;margin:0 0 8px}
+.booklet-document .bulletin-table th,.booklet-document .bulletin-table td{padding:4px}
+.booklet-document .bulletin-table th:first-child{width:26%}
+.booklet-document .bulletin-table th:last-child{width:22%}
+.booklet-document .bulletin-table td p{margin:2px 0}
+.booklet-document .prayer-list{font-size:1.03em;padding-left:18px;margin:6px 0 8px}
+.booklet-document .prayer-list li{margin:0 0 8px;padding:5px 0}
+.booklet-document .bulletin-join{margin:4px 0 8px;gap:7px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.booklet-document .bulletin-join>div{padding:5px}
+.booklet-document .bulletin-join li{padding:1px 0}
+.booklet-document .bulletin-qr{padding:7px;margin:4px 0 8px;gap:7px;flex-wrap:nowrap}
+.booklet-document .bulletin-qr>img{width:76px;height:76px}
+.booklet-document .bulletin-qr>div{min-width:0}
+.booklet-document .bulletin-qr p{font-size:.88em}
+.booklet-document .bulletin-foot{font-size:.66em;padding:5px 0;margin-top:auto}
+.booklet-document .bulletin-page.booklet-blank{border-top:0;background:#fff}
+.booklet-document .bulletin-page.cover-page{padding:12px;display:flex;flex-direction:column;align-items:center;text-align:center;border:1px solid #d1b47c;border-top:4px solid #173b5c;border-bottom:4px solid #173b5c}
+.booklet-document[class$="-landscape"] .cover-page .bulletin-logos{margin:6px 0;gap:14px}
+.booklet-document[class$="-landscape"] .cover-page .bulletin-logos img{height:55px}
+.booklet-document[class$="-landscape"] .cover-page .bulletin-brand{font-size:.95em;align-self:center}
+.booklet-document[class$="-landscape"] .cover-page .cover-inner{padding:7px 0 4px;border-left:0;flex:1}
+.booklet-document[class$="-landscape"] .cover-page .cover-inner h1{font-size:2.5em;line-height:.98;margin:7px 0 4px}
+.booklet-document[class$="-landscape"] .cover-page .cover-inner h2{font-size:1.25em}
+.booklet-document[class$="-landscape"] .cover-page .cover-divider{display:block;width:53px;margin:9px 0 2px}
+.booklet-document[class$="-landscape"] .cover-page .cover-art{height:110px;align-self:center;width:100%;margin:6px 0 3px}
+.booklet-document .cover-page .cover-bottom{margin:4px 0;font-size:.65em}
+.booklet-document .cover-page .cover-date{padding:5px 8px;margin:6px 0 3px;min-width:0}
+.booklet-document .cover-page.cover-dense .cover-art{height:70px}
+.booklet-document .cover-page.cover-dense .cover-inner h1{font-size:2.1em}
+@media print{
+  .booklet-document{display:block!important}
+  .booklet-side-wrap{min-width:0;width:100%;height:auto;max-width:none;margin:0;break-after:page;break-inside:avoid}
+  .booklet-side-wrap:last-child{break-after:auto}
+  .booklet-side-label{display:none!important}
+  .booklet-side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;height:calc(var(--paper-height) - 27mm);aspect-ratio:auto;background:#fff;border:0;box-shadow:none;gap:0;break-inside:avoid}
+  .booklet-panel{border-right:0;min-height:0;display:flex;min-width:0;align-items:stretch}
+  .booklet-panel:first-child{border-right:.6pt dashed #adb6bf}
+  .booklet-document .bulletin-page{display:flex;flex-direction:column;break-after:auto;break-inside:avoid;min-height:0;aspect-ratio:auto;max-width:none;padding:3mm 3.4mm;box-shadow:none;border-top:1.5pt solid #294766;font-size:8pt;line-height:1.3;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .booklet-document .bulletin-page h2{font-size:13pt;margin:2mm 0}
+  .booklet-document .bulletin-page h3{font-size:8.5pt;margin:1.6mm 0 1mm}
+  .booklet-document .bulletin-page-head{font-size:6pt;padding:1mm 0 1.5mm}
+  .booklet-document .bulletin-meta{font-size:7pt;padding:1.4mm;margin-bottom:1.4mm}
+  .booklet-document .bulletin-table{font-size:7.3pt;line-height:1.2;margin-bottom:1.5mm}
+  .booklet-document .bulletin-table th,.booklet-document .bulletin-table td{padding:.85mm 1mm}
+  .booklet-document .bulletin-table td p{font-size:.9em;margin:.5mm 0}
+  .booklet-document .bulletin-foot{font-size:6pt;margin-top:auto!important;padding:1.4mm 0}
+  .booklet-document .prayer-list{font-size:8.5pt;padding-left:4mm}
+  .booklet-document .prayer-list li{padding:1.5mm 0;margin:0 0 2mm}
+  .booklet-document .bulletin-join{gap:1.7mm;margin:1mm 0 2mm}
+  .booklet-document .bulletin-join>div{padding:1.2mm}
+  .booklet-document .bulletin-qr{padding:1.5mm;margin:1mm 0 3mm;gap:2mm}
+  .booklet-document .bulletin-qr>img{width:24mm;height:24mm}
+  .booklet-document .bulletin-qr>div{font-size:7pt}
+  .booklet-document .bulletin-page.cover-page{display:flex;flex-direction:column;min-height:0;padding:4mm 3mm;gap:0;border-top:2pt solid #173b5c;border-bottom:2pt solid #173b5c}
+  .booklet-document .cover-page::before{inset:1.5mm}
+  .booklet-document[class$="-landscape"] .cover-page .bulletin-logos{gap:4mm;margin:1mm 0}
+  .booklet-document[class$="-landscape"] .cover-page .bulletin-logos img{height:20mm}
+  .booklet-document[class$="-landscape"] .cover-page .bulletin-brand{font-size:7.8pt;gap:.5mm}
+  .booklet-document[class$="-landscape"] .cover-page .cover-inner{padding:2mm 0;border-left:0}
+  .booklet-document[class$="-landscape"] .cover-page .cover-inner h1{font-size:25pt!important;margin:2mm 0;line-height:.98}
+  .booklet-document[class$="-landscape"] .cover-page .cover-inner h2{font-size:12pt!important;margin:1mm 0}
+  .booklet-document[class$="-landscape"] .cover-page .cover-art{height:32mm;margin:1.5mm 0 1mm}
+  .booklet-document .cover-page .cover-date{padding:1mm 3mm;margin:2mm 0 1mm}
+  .booklet-document .cover-page .cover-bottom{font-size:6pt;margin:1mm 0}
+  .booklet-document .cover-page.cover-dense .cover-inner h1{font-size:19pt!important}
+  .booklet-document .cover-page.cover-dense .cover-art{height:19mm}
+  .booklet-document.paper-a5-landscape .bulletin-page,.booklet-document.paper-halfletter-landscape .bulletin-page{font-size:7pt;padding:2mm}
+  .booklet-document.paper-a5-landscape .bulletin-table,.booklet-document.paper-halfletter-landscape .bulletin-table{font-size:6.5pt}
+  .booklet-document.paper-a5-landscape .bulletin-qr>img,.booklet-document.paper-halfletter-landscape .bulletin-qr>img{width:20mm;height:20mm}
+  .booklet-document.paper-a5-landscape .cover-page .bulletin-logos img,.booklet-document.paper-halfletter-landscape .cover-page .bulletin-logos img{height:15mm}
+  .booklet-document.paper-a5-landscape .cover-page .bulletin-brand,.booklet-document.paper-halfletter-landscape .cover-page .bulletin-brand{font-size:6.4pt}
+  .booklet-document.paper-a5-landscape .cover-page .cover-inner h1,.booklet-document.paper-halfletter-landscape .cover-page .cover-inner h1{font-size:20pt!important}
+  .booklet-document.paper-a5-landscape .cover-page .cover-art,.booklet-document.paper-halfletter-landscape .cover-page .cover-art{height:21mm}
+  .booklet-document .bulletin-page.booklet-blank{border-top:0}
+}
