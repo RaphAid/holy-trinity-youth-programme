@@ -16,7 +16,7 @@ const fmtDate=new Intl.DateTimeFormat('en-CA',{dateStyle:'long',timeZone:'UTC'})
 const dateOf=d=>new Date(d+'T12:00:00Z');
 const templateClock=(start,offset)=>{let [h,m]=start.split(':').map(Number);const n=h*60+m+offset;h=Math.floor(n/60)%24;m=n%60;return (h%12||12)+':'+String(m).padStart(2,'0')+(h<12?' AM':' PM')+(n>=1440?' (next day)':'');};
 const PDF_URL='./member-registration-form.pdf';
-const WHATSAPP_QR={url:'',image:''}; // Configure only after verified church group invitation and QR PNG are provided.
+const WHATSAPP_QR={url:"https://chat.whatsapp.com/Hzjmy4cjULeGO8mOUR0QA4?s=sw&p=a&iam=2",image:'./whatsapp-group-qr.png'}; // Configure only after verified church group invitation and QR PNG are provided.
 const PDF_PUBLIC_URL='https://raphaid.github.io/holy-trinity-youth-programme/member-registration-form.pdf';
 const BULLETIN_TYPES=['Sunday Worship Service','Half-night prayer','Other programme'];
 const BULLETIN_PAPERS=['A4','A5','Letter','Half-letter','Legal'];
@@ -95,7 +95,7 @@ function studioDocument(d){
  const prayerChunks=booklet?pack(d.prayers,prayerLimit,small?470:800,p=>p.length):[d.prayers];
  const prayers=prayerChunks.map((ps,i)=>page('Prayers for the week'+(prayerChunks.length>1?' · '+(i+1)+'/'+prayerChunks.length:''),ps.length?'<ol class="prayer-list">'+ps.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ol>':'<p>Prayer focuses to be provided by the service leader.</p>'));
  let ministryChunks=booklet?pack(ministries,small?8:12,small?290:500,m=>m.length):[ministries];
- const ministryPages=ministryChunks.map((ms,i)=>page(i===ministryChunks.length-1?'Find your place. Grow & serve.':'Ministries & teams · continued','<p>'+esc(d.invitation)+'</p><div class="bulletin-join"><div><h3>Church organizations</h3>'+list(org)+'</div><div><h3>Ministries & teams</h3>'+list(ms)+'</div></div>'+(i===ministryChunks.length-1?'<div class="bulletin-qr"><img src="./member-registration-qr.png" alt="Scan for member registration / printable form"><div><h3>New members — welcome!</h3><p>Scan for member registration / printable form. The landing page currently provides a blank form to return directly to the church.</p><a href="https://raphaid.github.io/holy-trinity-youth-programme/registration.html">Open registration page</a></div></div>'+studioWhatsAppQR():'')));
+ const ministryPages=ministryChunks.map((ms,i)=>page(i===ministryChunks.length-1?'Find your place. Grow & serve.':'Ministries & teams · continued','<p>'+esc(d.invitation)+'</p><div class="bulletin-join"><div><h3>Church organizations</h3>'+list(org)+'</div><div><h3>Ministries & teams</h3>'+list(ms)+'</div></div>'+(i===ministryChunks.length-1?'<div class="bulletin-qr-pair">'+'<div class="bulletin-qr"><img src="./member-registration-qr.png" alt="Scan for member registration / printable form"><div><h3>New members — welcome!</h3><p>Scan for the printable registration form. Return it to the church welcome team.</p><a href="https://raphaid.github.io/holy-trinity-youth-programme/registration.html">Open registration page</a></div></div>'+studioWhatsAppQR()+'</div>':'')));
  const extraTexts=d.extra.trim()?(booklet?pack(d.extra.trim().split(/\s+/),999,small?450:800,w=>w.length+1).map(words=>words.join(' ')):[d.extra]):[];const extra=extraTexts.map((text,i)=>page('Announcements & next steps'+(extraTexts.length>1?' · '+(i+1)+'/'+extraTexts.length:''),'<div class="bulletin-extra">'+esc(text)+'</div>'));
  const pages=[cover,...programmes,...prayers,...extra,...ministryPages];
  if(!booklet)return '<div class="bulletin-document '+studioPaperClass(d)+'">'+pages.join('')+'</div>';

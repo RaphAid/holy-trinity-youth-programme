@@ -385,3 +385,18 @@
  .booklet-document.paper-a5-landscape .bulletin-table.compact-programme td:last-child,.booklet-document.paper-halfletter-landscape .bulletin-table.compact-programme td:last-child{font-size:7.2pt}
  .booklet-document.paper-a5-landscape .bulletin-table.compact-programme td,.booklet-document.paper-halfletter-landscape .bulletin-table.compact-programme td{padding:1mm .65mm}
 }
+
+/* Two clearly separated invitation codes on the ministry panel. */
+.bulletin-qr-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:4px 0 8px}
+.bulletin-qr-pair:has(> :only-child){grid-template-columns:1fr}
+.bulletin-qr-pair .bulletin-qr{display:flex;flex-direction:column;align-items:center;text-align:center;gap:3px;margin:0;padding:6px;min-width:0}
+.bulletin-qr-pair .bulletin-qr>div{min-width:0}
+.bulletin-qr-pair .bulletin-qr h3{margin:3px 0}
+.bulletin-qr-pair .bulletin-qr p{margin:2px 0}
+.booklet-document .bulletin-qr-pair .bulletin-qr>img{width:80px;height:80px}
+@media print{
+ .bulletin-qr-pair{gap:1.8mm;margin:1mm 0 2mm;break-inside:avoid}
+ .bulletin-qr-pair .bulletin-qr{padding:1mm;gap:.5mm}
+ .booklet-document .bulletin-qr-pair .bulletin-qr>img{width:25mm;height:25mm}
+ .booklet-document.paper-a5-landscape .bulletin-qr-pair .bulletin-qr>img,.booklet-document.paper-halfletter-landscape .bulletin-qr-pair .bulletin-qr>img{width:20mm;height:20mm}
+}
