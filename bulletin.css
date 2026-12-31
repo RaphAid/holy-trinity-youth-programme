@@ -349,3 +349,39 @@
   .booklet-document.paper-a5-landscape .cover-page .cover-art,.booklet-document.paper-halfletter-landscape .cover-page .cover-art{height:21mm}
   .booklet-document .bulletin-page.booklet-blank{border-top:0}
 }
+
+/* Compact folded order of worship: preserve readable time, activity and lead. */
+.print-notes-choice{margin-top:12px;background:#fffdf7;border-color:#d9c69e;line-height:1.35}
+.booklet-document .booklet-side-wrap{min-width:680px}
+.booklet-document.paper-letter-landscape{--booklet-ratio:255.4/188.9}
+.booklet-document.paper-a4-landscape{--booklet-ratio:273/183}
+.booklet-document.paper-a5-landscape{--booklet-ratio:190/121}
+.booklet-document.paper-halfletter-landscape{--booklet-ratio:197.9/112.7}
+.booklet-document.paper-legal-landscape{--booklet-ratio:331.6/188.9}
+.booklet-document .booklet-side{aspect-ratio:var(--booklet-ratio,var(--paper-ratio));align-items:stretch}
+.booklet-document .compact-time-note{font-size:.75em;color:#4b6376;margin:0 0 5px;line-height:1.3}
+.booklet-document .bulletin-table.compact-programme{font-size:10px;line-height:1.25;table-layout:fixed;margin:0 0 8px}
+.booklet-document .bulletin-table.compact-programme th:first-child{width:28%}
+.booklet-document .bulletin-table.compact-programme th:last-child{width:27%}
+.booklet-document .bulletin-table.compact-programme td,.booklet-document .bulletin-table.compact-programme th{padding:5px 4px;vertical-align:middle}
+.booklet-document .bulletin-table.compact-programme td{overflow-wrap:normal;word-break:normal}
+.booklet-document .bulletin-table.compact-programme td:first-child{font-size:.89em;color:#244561}
+.booklet-document .bulletin-table.compact-programme td:nth-child(2){overflow-wrap:anywhere}
+.booklet-document .bulletin-table.compact-programme td:last-child{font-size:.94em;overflow-wrap:anywhere}
+.booklet-document .bulletin-table.compact-programme .row-time{white-space:nowrap;font-variant-numeric:tabular-nums;letter-spacing:-.025em}
+.booklet-document .bulletin-table.compact-programme tbody tr:nth-child(even){background:#f4f7f9}
+.booklet-document .bulletin-table.compact-programme tbody tr:last-child td{border-bottom:1px solid #ba9d66}
+.booklet-document .whatsapp-qr{border-color:#90c2a6;background:#f0f9f4}
+@media print{
+ .booklet-document .booklet-side-wrap{min-width:0!important}
+ .booklet-document .booklet-side{aspect-ratio:auto;height:calc(var(--paper-height) - 27mm)}
+ .booklet-document .compact-time-note{font-size:6.6pt;margin:0 0 1.3mm}
+ .booklet-document .bulletin-table.compact-programme{font-size:9pt;line-height:1.18;margin-bottom:2mm}
+ .booklet-document .bulletin-table.compact-programme td,.booklet-document .bulletin-table.compact-programme th{padding:1.45mm 1mm}
+ .booklet-document .bulletin-table.compact-programme td:first-child{font-size:8pt}
+ .booklet-document .bulletin-table.compact-programme td:last-child{font-size:8.4pt}
+ .booklet-document.paper-a5-landscape .bulletin-table.compact-programme,.booklet-document.paper-halfletter-landscape .bulletin-table.compact-programme{font-size:7.6pt}
+ .booklet-document.paper-a5-landscape .bulletin-table.compact-programme td:first-child,.booklet-document.paper-halfletter-landscape .bulletin-table.compact-programme td:first-child{font-size:6.8pt}
+ .booklet-document.paper-a5-landscape .bulletin-table.compact-programme td:last-child,.booklet-document.paper-halfletter-landscape .bulletin-table.compact-programme td:last-child{font-size:7.2pt}
+ .booklet-document.paper-a5-landscape .bulletin-table.compact-programme td,.booklet-document.paper-halfletter-landscape .bulletin-table.compact-programme td{padding:1mm .65mm}
+}
